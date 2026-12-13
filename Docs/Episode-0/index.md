@@ -5,12 +5,12 @@
 > - **哔哩哔哩（B 站）：** https://www.bilibili.com/video/BV15o8B6CEqD  
 > - **小红书：** https://xhslink.com/o/9DXpgS3F2be
 > 
-> 本文为《以开源字体爱好者之名》的视频稿版本，在原专栏基础上进行一些调整和删改。原始版本详见[↗ 此处](https://des-magmeta.github.io/posts/2026-07-01/)。
+> 本文为同名文章的视频稿版本，与初版文稿有所出入。原始版本详见[↗ 此处](https://des-magmeta.github.io/posts/2026-07-01/)。
 
 # 以开源字体爱好者之名：我严正奉劝你们，开源不是你们为所欲为的免死金牌
 <div align="center">
 
-![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/cover.jpeg)  
+![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/cover.jpg)  
 </div>
 如果，开源字体遭到打包倒卖却被视为理所当然，可以明目张胆改头换面、据为己有，乃至成为 AI 技术的祭品，却被声称「原创造字」，那么还会有多少人坚持「开源精神」？
 
@@ -23,8 +23,9 @@
 开源字体以其免费商用的特点，惠及和造福了相当一部分设计师和普通使用者。在传统字体使用惯例中，以方正字库为例，商业授权字体根据使用范围、类型不同，所需的价格也不同，即使是最便宜的基础字体，可选的最低价位都要 0.15 万元的授权费，这对多数使用者而言堪比天价。面对如此高昂的授权费用，他们舍不得付费购买字体。相比之下，开源字体因其使用成本低、法律风险小等特点，一度成为了许多个人使用者的首选。
 
 <div align="center">
+<!--![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/bills-FounderType.jpeg)-->
 
-![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/bills-FounderType.jpeg)  
+![](https://des-magmeta.github.io/_astro/bills-FounderType.DlIeU6jH_dRFJo.webp)  
 
 方正字体的商业授权费用，可选的最低价位为 1500 元
 </div>
@@ -40,8 +41,9 @@
 SIL OFL 1.1 协议里明明白白写着 **「『修改版本』的『字型软件』不得使用『保留字型名称』」**，在他们眼里那纯纯是作者的「单方面废话」。他们把设计师基于「自由传播」理念给予的信任，曲解为「价格为零」的施舍，然后大肆掠夺。这就像有人走进一家写着「免费品尝」的食品店，把整盘试吃品端走，还理直气壮地说：「你写的免费，我端回家当晚餐吃怎么了？」
 
 <div align="center">
+<!--![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/license-SIL.png)-->  
 
-![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/license-SIL.png)  
+![](https://des-magmeta.github.io/_astro/license-SIL.GTrI2s62_2pYBNe.webp)  
 
 SIL OFL 1.1 许可协议中文译文
 </div>
@@ -55,8 +57,9 @@ SIL OFL 1.1 许可协议中文译文
 最搞笑的是这群人的双标现场：他们一边在网上痛骂「字体版权方都是黑心资本家，一套字体天价授权费简直是抢钱」，一边声明「版权归原字库所有，不可商用，严禁倒卖二传」，一边转头把开源作者免费分享的字体投入 AI 造字作为原材料，随后给生成轮廓犹如狗啃一般的字打上「原创造字」的标签，接商单的时候一款字敢收几十块。
 
 <div align=center>
+<!--![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/evidence-1.jpg)-->
 
-![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/evidence-1.jpg)  
+![](https://des-magmeta.github.io/_astro/evidence-1.DYNGKdBn_1IM2R0.webp)
   <span>
   
   某博主展示字图与「小夏字体」(Konatu) 字图对比
@@ -76,8 +79,9 @@ SIL OFL 1.1 许可协议中文译文
 他们或许不知道，开源一旦不复存在，或许将会没有更多的开发者愿意将自己的劳动成果，以开源的形式造福普罗大众。每一位个人使用者都将为了一份海报、一条视频，乃至一份文档中的字体支付不菲的授权费用。「版权蟑螂」和「讼棍」的印象并不会在人们心中消失，反而会因此进一步深化。
 
 <div align="center">
+<!--![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/bills.webp)-->  
 
-![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/bills.webp)  
+![](https://des-magmeta.github.io/_astro/bills.DtiIcvcg_c3cY4.webp)
 
 某站点显示，一款字体的商业授权费用价格不菲
 </div>
