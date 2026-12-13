@@ -1,2 +1,20 @@
 # Font-and-prooF
-A column criticizing font problems, like resalling free fonts, etc., and supporting Material. 批判字体乱象的「字之证」专栏及相关材料
+「字之证」（Font & Prooꓞ）专栏及相关材料
+
+## 简介
+本仓库用于归档同名专栏作品，其中包括文字稿、引用图片、相关证据等。
+
+考虑到个别平台可能对视频版本进行限流、下架等措施，完整内容请以本仓库文字稿为准。
+
+## 文字稿
+- EP #0：[以开源字体爱好者之名：我严正奉劝你们，开源不是你们为所欲为的免死金牌](./Docs/Episode-0/index.md)
+
+## 版本
+- 第零章 视频版：2026/8/22
+- 立项：2026/7/4
+
+## 制作人员
+编制：仲代骆驼 Magmeta
+
+## 授权信息
+本系列作品以 [CC BY-NC-SA 4.0](License.txt) 授权。
