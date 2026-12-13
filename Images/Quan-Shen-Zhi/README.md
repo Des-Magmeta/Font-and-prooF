@@ -28,5 +28,18 @@
 - [「原创造字」v17：预览内测｜超级小仓百黑](https://mp.weixin.qq.com/s/bF8tgM1ij1a4B1RizMZF5Q)
 - [「原创造字」v18：预览内测｜犬仓·颜真卿书](https://mp.weixin.qq.com/s/Ec2JUEaUcgePUfzsn-Ezxw)
 
+该博主自 2026 年 8 月 25 日发布（过）的「开源衍生造字」系列文章有：
+- [「衍生造字」Part.1：基于Klee One开源制作｜犬仓书楷](https://mp.weixin.qq.com/s/Q2bWB0V1xFB01XGvXio_Lg)
+- [「衍生造字」Part.2：基于KleeOne开源制作｜犬仓书楷·半糖](https://mp.weixin.qq.com/s/i85QIIDXrOj0VG32_btflw)
+- [「衍生开源造字」Part.3：基于小杉圆体开源制作｜犬仓丘丸1.0](https://mp.weixin.qq.com/s/WSUVkeDJXu5bYnNTltvpzA)
+- [「衍生开源造字」V4：基于瀬戸フォント开源制作｜花嫁1.0](https://mp.weixin.qq.com/s/lJ1YOjQ_G-Sxf4JvIuTS4g)
+- [重大革新：引入全新技术，提升字型十倍精度-犬仓书楷2.0](https://mp.weixin.qq.com/s/wyXnQgD4RvgXPRdmLJzCxg)
+- [「衍生开源造字」V5：基于小夏Konatu开源制作｜拾陆旧黑 正式版](https://mp.weixin.qq.com/s/1wYfvzn7Zu3ng77rDvDWHQ)<sup>②</sup> 
+- [「衍生开源造字」V6：完全复古｜犬仓旧明朝](https://mp.weixin.qq.com/s/8lMHofNT81DREiDnmZjbEA)
+- [「衍生开源造字」V7：基于Stick开源制作｜犬仓寒枝黑](https://mp.weixin.qq.com/s/dEVGkv5vTRXjZp35SMv4Nw)
+- [「衍生开源造字」V7：新增13047枚汉字｜犬仓寒枝黑1.5](https://mp.weixin.qq.com/s/o4wC86PJjC8o7ioEZm8reQ)
+- [「衍生开源造字」V8：基于たぬゴ角开源新增造字｜犬仓糖果](https://mp.weixin.qq.com/s/OkDTKvq4N2UfZpTVFbpkSA)
+
 > [!NOTE]  
-> ①据网友考证，该文章已于 2026 年 9 月 14 日（一说 15 日）删除，现已无法访问。
+> ① 据网友考证，该文章已于 2026 年 9 月 14 日（一说 15 日）删除，现已无法访问。  
+> ② 在该文章发布前，①处文章曾存在过一段时间。
