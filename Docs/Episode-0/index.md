@@ -7,6 +7,11 @@
 > 
 > 本文为《以开源字体爱好者之名》的视频稿版本，在原专栏基础上进行一些调整和删改。原始版本详见[↗ 此处](https://des-magmeta.github.io/posts/2026-07-01/)。
 
+# 以开源字体爱好者之名：我严正奉劝你们，开源不是你们为所欲为的免死金牌
+<div align="center">
+
+![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/cover.jpeg)  
+</div>
 如果，开源字体遭到打包倒卖却被视为理所当然，可以明目张胆改头换面、据为己有，乃至成为 AI 技术的祭品，却被声称「原创造字」，那么还会有多少人坚持「开源精神」？
 
 从几年前开源字体遭到倒卖，到近期某博主以开源字体为原材料，使用 AI 技术生成字形却自称「原创造字」，再到知名字体博主＠霞鹜lxgw 遭第三方改作肆意「碰瓷」，国内开源字体生态的乱象已让无数设计师寒心。有人因为开源和免费商用而受益，但某些人却对开源似乎产生了一种致命的幻觉：「开源」二字，就是可以肆意妄为的「免死金牌」。
@@ -19,7 +24,7 @@
 
 <div align="center">
 
-![方正字体的商业授权费用，可选的最低价位为 1500 元](./bills-FounderType.jpeg)
+![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/bills-FounderType.jpeg)  
 
 方正字体的商业授权费用，可选的最低价位为 1500 元
 </div>
@@ -36,7 +41,7 @@ SIL OFL 1.1 协议里明明白白写着 **「『修改版本』的『字型软�
 
 <div align="center">
 
-![SIL OFL 1.1 许可协议中文译文](./license-SIL.png)
+![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/license-SIL.png)  
 
 SIL OFL 1.1 许可协议中文译文
 </div>
@@ -51,7 +56,7 @@ SIL OFL 1.1 许可协议中文译文
 
 <div align=center>
 
-![某博主展示字图与「小夏字体」(Konatu) 字图对比](./evidence-1.jpg)
+![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/evidence-1.jpg)  
   <span>
   
   某博主展示字图与「小夏字体」(Konatu) 字图对比
@@ -72,7 +77,7 @@ SIL OFL 1.1 许可协议中文译文
 
 <div align="center">
 
-![某站点显示，一款字体的商业授权费用价格不菲](./bills.webp)
+![](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-0/bills.webp)  
 
 某站点显示，一款字体的商业授权费用价格不菲
 </div>
@@ -85,7 +90,7 @@ SIL OFL 1.1 许可协议中文译文
 如果你觉得被冒犯了，那说的就是你这种人。
 
 ## 附录 | 参考文献
-1. [The Open Source Definition (开源释义)](https://opensource.org/osd)
+1. [The Open Source Definition](https://opensource.org/osd) (开源释义)
 2. [OSI Approved Licenses](https://opensource.org/licenses) (OSI 认可之协议)
 3. [SIL OPEN FONT LICENSE](https://opensource.org/license/OFL-1.1) (SIL OFL 1.1)
 4. [违约记录. LXGW](https://github.com/lxgw/lxgw/blob/main/documents/breach_record.md)
