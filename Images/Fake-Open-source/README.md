@@ -1,6 +1,6 @@
 # 虚假开源字体事件
 ## 简介
-GitHub 项目 Euphrosina/TingLuWenKai 疑似未经授权使用「仓耳今楷05 W04」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
+GitHub 项目 `Euphrosina/TingLuWenKai` 疑似未经授权使用「仓耳今楷 05 W04」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
 
 ## 项目情况
 
@@ -9,20 +9,20 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 当前主分支 commit：`d4cfead080ef05178badfc2154b3546d159f3c84`（2026-12-21）
 
 仓库内直接包含涉事字体文件：
-- fonts/TingLuWenKai-Regular.ttf
-- fonts/TingLuWenKai-Light.ttf
+- `fonts/TingLuWenKai-Regular.ttf`
+- `fonts/TingLuWenKai-Light.ttf`
 
-该仓库的 README、字段说明及 OFL.txt 将字体作者写为「穗穗念」，以 SIL Open Font License 1.1 发布，并声明保留字体名“汀鹭文楷 / TingLuWenKai”。仓库的 GitHub 许可标识也被识别为 OFL-1.1。
+该仓库的 README、字段说明及 OFL.txt 将字体作者写为「穗穗念」，以 SIL Open Font License 1.1 发布，并声明保留字体名「汀鹭文楷」「TingLuWenKai」。仓库的 GitHub 许可标识也被识别为 OFL-1.1。
 
 ## 技术比对
 
-将仓库中的 `TingLuWenKai-Regular.ttf` 与从北京仓耳文字技术有限公司（下称「仓耳字库」）官网下载的「仓耳今楷05 W04」进行逐表比对，以下为进行比较的字体信息。
+将仓库中的 `TingLuWenKai-Regular.ttf` 与从北京仓耳文字技术有限公司（下称「仓耳字库」）官网下载的「仓耳今楷 05 W04」进行逐表比对，以下为进行比较的字体信息。
 
 - 涉事组：
   - 字体名称：TingLuWenKai-Regular.ttf
   - SHA-256：`7389c2be321adc761d37f335ad00223dbc7747728530cab9d19adf62e62b0c7b`
 - 对照组：
-  - 字体名称：仓耳今楷05 W04
+  - 字体名称：仓耳今楷 05 W04
   - 版本号：Version 0.001
   - SHA-256：`ef34724937baf938fb35a079d3b7f8f175cf56070870e60b90e02a96a633d27f`
 
@@ -38,20 +38,20 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 
 该仓库的字段说明自己写明「本次仅补充元数据，未修改任何字形轮廓」，与上述 `glyf` 表逐字节一致的结果相符。换言之，该 Regular 字体使用的就是仓耳字库「仓耳今楷05 W04」的原始字形数据，但只改换名称、版权和许可信息。
 
-TingLuWenKai-Light.ttf 目前尚未进行逐个字形比对；但仓库对两枚字体作了相同的作者与 OFL 声明，推测很有可能也有类似问题。
+`TingLuWenKai-Light.ttf` 目前尚未进行逐个字形比对；但仓库对两枚字体作了相同的作者与 OFL 声明，推测很有可能也有类似问题。
 
 ## 许可核对
 
 仓耳字库官网「免费字体」栏目列出的 6 套 22 款字体中不包含《仓耳今楷》：
 https://www.tsanger.cn/category/114
 
-「仓耳今楷 05-W04」产品页显示其属于**商用需授权**的字体：
+「仓耳今楷 05 W04」产品页显示其属于**商用需授权**的字体：
 https://www.tsanger.cn/product/48
 
 仓耳字库的免费字体授权声明本身也不是 SIL OFL，且要求衍生字体仍按该协议分发：
 https://www.tsanger.cn/107.html
 
-另外，原「仓耳今楷05 W04」的 name 表本身已写明，**使用该字体须事先取得贵司的书面许可**。
+另外，原「仓耳今楷 05 W04」的 name 表本身已写明，**使用该字体须事先取得贵司的书面许可**。
 
 ## 公开传播情况
 
@@ -59,7 +59,9 @@ https://www.tsanger.cn/107.html
 - 链接：https://www.bilibili.com/video/BV1YcUfz4ESj
 - UP 主：与我短暂相爱；发布时间：2026-12-21 17:54（UTC+8）；时长约 1 分 37 秒
 - 视频简介提及：
-  > 「汀鹭文楷」是一支开源中文手写楷体，由穗穗念制作……许可：SIL OFL 1.1，保留字名「汀鹭文楷」「TingLuWenKai」，可免费使用、修改与原样分发……作者：穗穗念；开源仓库：https://github.com/Euphrosina/TingLuWenKai
+  > 「汀鹭文楷」是一支开源中文手写楷体，由穗穗念制作……许可：SIL OFL 1.1，保留字名「汀鹭文楷」「TingLuWenKai」，可免费使用、修改与原样分发……  
+  > 作者：穗穗念；  
+  > 开源仓库：https://github.com/Euphrosina/TingLuWenKai
 - UP 主置顶评论：
   > 字体仓库放在这里啦：……采用 SIL OFL 1.1 许可，可以免费使用和原样分发但是要遵守开源许可协议哦。喜欢的小伙伴可以给我点点 Star……
 
