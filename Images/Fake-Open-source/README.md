@@ -5,8 +5,10 @@ GitHub 项目 Euphrosina/TingLuWenKai 疑似未经授权使用「仓耳今楷05 
 ## 项目情况
 
 GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
+
 当前主分支 commit：`d4cfead080ef05178badfc2154b3546d159f3c84`（2026-12-21）
-仓库内直接包含：
+
+仓库内直接包含涉事字体文件：
 - fonts/TingLuWenKai-Regular.ttf
 - fonts/TingLuWenKai-Light.ttf
 
@@ -16,26 +18,25 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 
 将仓库中的 `TingLuWenKai-Regular.ttf` 与从北京仓耳文字技术有限公司（下称「仓耳字库」）官网下载的「仓耳今楷05 W04」进行逐表比对，以下为进行比较的字体信息。
 
-涉事组：
-- 字体名称：TingLuWenKai-Regular.ttf
-- SHA-256：`7389c2be321adc761d37f335ad00223dbc7747728530cab9d19adf62e62b0c7b`
-
-对照组：
-- 字体名称：仓耳今楷05 W04
-- 版本号：Version 0.001
-- SHA-256：`ef34724937baf938fb35a079d3b7f8f175cf56070870e60b90e02a96a633d27f`
+- 涉事组：
+  - 字体名称：TingLuWenKai-Regular.ttf
+  - SHA-256：`7389c2be321adc761d37f335ad00223dbc7747728530cab9d19adf62e62b0c7b`
+- 对照组：
+  - 字体名称：仓耳今楷05 W04
+  - 版本号：Version 0.001
+  - SHA-256：`ef34724937baf938fb35a079d3b7f8f175cf56070870e60b90e02a96a633d27f`
 
 对比结果如下：
 - 两枚字体的字形数均为 29,063，码位数均为 29,093，UPM 均为 1000；
 - `glyf` 表 SHA-256 均为 `225da4237aaa533836a1aa631ca84a9b9cba0d6c481e8be257cbb9182a8b433e`；
 - `loca`、`hmtx`、`hhea`、`maxp`、`post`、`GSUB`、`GDEF`、`cvt`、`fpgm`、`gasp`、`prep` 等表逐字节一致，`cmap` 映射一致，`head.created` 也相同（3723823421）；
 - 差异集中在元数据：
-  - name 表中原本的版权声明及「Before using this font, you must be authorized by Beijing Tsanger Character Technology Co., Ltd.」（以及对应的中文“无论您以何种方式使用该字体，您必须事先获得北京仓耳文字技术有限公司的正式书面许可”）被替换为「穗穗念」及 SIL OFL 1.1 内容；
+  - name 表中原本的版权声明及「**Before using this font, you must be authorized by Beijing Tsanger Character Technology Co., Ltd.**」（以及对应的中文「**无论您以何种方式使用该字体，您必须事先获得北京仓耳文字技术有限公司的正式书面许可**」）被替换为「穗穗念」及 SIL OFL 1.1 内容；
   - OS/2 的 `fsType` 由 8 改为 0；
   - 家族名、PostScript 名、版本号分别改为 TingLuWenKai / TingLuWenKai-Regular / 1.000；
   - 原字体的 `DSIG` 表被删除。
 
-该仓库的字段说明自己写明“本次仅补充元数据，未修改任何字形轮廓”，与上述 `glyf` 表逐字节一致的结果相符。换言之，这枚 Regular 字体使用的就是贵司“仓耳今楷05 W04”的原始字形数据，只是改换了名称、版权和许可信息。
+该仓库的字段说明自己写明「本次仅补充元数据，未修改任何字形轮廓」，与上述 `glyf` 表逐字节一致的结果相符。换言之，该 Regular 字体使用的就是仓耳字库「仓耳今楷05 W04」的原始字形数据，但只改换名称、版权和许可信息。
 
 TingLuWenKai-Light.ttf 目前尚未进行逐个字形比对；但仓库对两枚字体作了相同的作者与 OFL 声明，推测很有可能也有类似问题。
 
