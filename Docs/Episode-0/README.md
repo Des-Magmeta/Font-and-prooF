@@ -97,21 +97,21 @@ SIL OFL 1.1 许可协议中文译文
 1. [The Open Source Definition](https://opensource.org/osd) (开源释义)
 2. [OSI Approved Licenses](https://opensource.org/licenses) (OSI 认可之协议)
 3. [SIL OPEN FONT LICENSE](https://opensource.org/license/OFL-1.1) (SIL OFL 1.1)
-4. [违约记录. LXGW](https://github.com/lxgw/lxgw/blob/main/documents/breach_record.md)
-5. 声明. LXGW  
+4. [LXGW《违约记录》](https://github.com/lxgw/lxgw/blob/main/documents/breach_record.md)
+5. LXGW《声明》  
 - 微博：https://weibo.com/6624339726/R5poUq43u  
 - Ｂ站：https://www.bilibili.com/opus/1216899818532634627  
 6. [方正字库｜商业授权](https://www.foundertype.com/index.php/About/powerbus.html)
-7. [买胡晓波字体还被告侵权？. 胡晓波工作室](https://mp.weixin.qq.com/s/0Dmpsd6LU5wXtz6zBuoiqw)
-8. [开源字体关系树. ZeoSeven Fonts (ZSFT)](https://fonts.zeoseven.com/tree/)
-9. [｢首款原创造字」独一无二｜拾陆旧黑beta 预览版 100/90/80/70/60. 犬神志](https://mp.weixin.qq.com/s/BhgleVjEyhqEnict1OCOzA)
+7. [胡晓波工作室《买胡晓波字体还被告侵权？》](https://mp.weixin.qq.com/s/0Dmpsd6LU5wXtz6zBuoiqw)
+8. [ZeoSeven Fonts (ZSFT) 开源字体关系树](https://fonts.zeoseven.com/tree/)
+9. [犬神志: ｢首款原创造字」独一无二｜拾陆旧黑beta 预览版 100/90/80/70/60](https://mp.weixin.qq.com/s/BhgleVjEyhqEnict1OCOzA)
 10. [当事人的长文辩解与反击](https://weibo.com/1257594001/R5ufSciMU)
-11. [小夏字体：一款风格清新简约的日系摩登字体免费商用. 猫啃网](https://www.maoken.com/freefonts/5640.html)
-12. [｢霞鹜文楷」拼字示例：衋（U+884B）. 霞鹜 lxgw](https://www.bilibili.com/video/BV1Xv4y157jE)
+11. [猫啃网《小夏字体：一款风格清新简约的日系摩登字体 免费商用》](https://www.maoken.com/freefonts/5640.html)
+12. [霞鹜 lxgw: ｢霞鹜文楷」拼字示例：衋（U+884B）](https://www.bilibili.com/video/BV1Xv4y157jE)
 13. [Chinese Font Generation & Completion System](https://github.com/wangwenho/HanziGen) (字生字：漢字字型生成與補全系統)
-14. [【通告】关于本人作品被盗用的情况通告. 数码迷](https://mp.weixin.qq.com/s/caftjm4kz2F7_QwPgdTliQ)
-15. [睁眼说瞎话的嘴脸. 云岫小窝](https://mp.weixin.qq.com/s/8uY2u_JJhL-ccWejoeuINQ)
-16. [iOS 27 Beta 2 苹方 VF，附技术分析. 云岫小窝](https://mp.weixin.qq.com/s/odh0sFhKd5kp5mkE9c9P4w)
+14. [数码迷《【通告】关于本人作品被盗用的情况通告》](https://mp.weixin.qq.com/s/caftjm4kz2F7_QwPgdTliQ)
+15. [云岫小窝《睁眼说瞎话的嘴脸》](https://mp.weixin.qq.com/s/8uY2u_JJhL-ccWejoeuINQ)
+16. [云岫小窝《iOS 27 Beta 2 苹方 VF，附技术分析》](https://mp.weixin.qq.com/s/odh0sFhKd5kp5mkE9c9P4w)
 
 > [!NOTE] 
-> 注：第 [9] 条原文链接已于 2026 年 9 月 14 日失效，经确认作者已删除，相关原文见本仓库备份。
+> 注：第 [9] 条原文链接已于 2026 年 9 月 14 日失效，经确认作者已删除，相关原文见本仓库备份<sub>[↗](https://github.com/Des-Magmeta/Font-and-prooF/Images/Quan-Shen-Zhi/Original_P1_Full.png)</sub>。
