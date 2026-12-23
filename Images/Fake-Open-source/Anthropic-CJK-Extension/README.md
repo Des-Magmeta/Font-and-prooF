@@ -1,6 +1,6 @@
 # 虚假开源字体事件之「Anthropic Sans CJK Extension」
 ## 简介
-GitHub 项目 `Euphrosina/AnthropicSans-CJK-Extention` 疑似未经授权使用「OPPO Sans」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
+GitHub 项目 `Euphrosina/AnthropicSans-CJK-Extention` 疑似未经授权使用「OPPO Sans」并以 Apache 2.0 / SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
 
 ## 项目情况
 
