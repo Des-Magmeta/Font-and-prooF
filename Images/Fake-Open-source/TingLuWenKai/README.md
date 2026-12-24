@@ -3,7 +3,6 @@
 GitHub 项目 `Euphrosina/TingLuWenKai` 疑似未经授权使用「仓耳今楷 05 W03」「仓耳今楷 05 W04」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
 
 ## 项目情况
-
 GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 
 当前主分支 commit：`30104b69b47d11255fc0b2c025a37ba046244baa`（2026-12-23）
@@ -15,6 +14,8 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 该仓库的 README、字段说明及 OFL.txt 将字体作者写为「穗穗念」，以 SIL Open Font License 1.1 发布，并声明保留字体名「汀鹭文楷」「TingLuWenKai」。仓库的 GitHub 许可标识也被识别为 OFL-1.1。
 
 ## 技术比对
+使用工具：FontTools 4.69.1、Pillow 13.0.0（FreeType 2.14.3）、Python 3.13 / 3.15
+
 ### 对比对象
 为便于表述，后续表述中将涉事组相关文件记作 A，对照组相对应的文件记作 B.
 
@@ -89,9 +90,9 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 | `post` | format 2.0，italicAngle 0，underline −100/50，字形名表相同 |
 | `OS/2` | usWeightClass 400、usWidthClass 5、fsSelection `0x00c0`、achVendID `UKWN`、PANOSE 全 0 |
 
-### 差异表详解
+---
+### 差异表
 #### `name`
-
 **Regular 对比（05-W04）：**
 
 | 字段 | 仓耳原版 05-W04 | TingLuWenKai Regular |
@@ -147,6 +148,7 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 - 对照组（W04 / W03）有一张 8 字节 `DSIG` 表：`0000000100000000`（version=1, numSignatures=0, flags=0），只是空占位、并非有效数字签名。
 - 涉事组（TingLu）已无 `DSIG` 表（重存时被丢弃）。
 
+---
 ### 独立复验
 #### 渲染逐像素比对
 用 Pillow 13.0.0 + FreeType 2.14.3（layout_engine = BASIC；Raqm 未安装，自动回退 BASIC）渲染以下样本文本：
@@ -170,8 +172,8 @@ GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
 | glyph 数 / glyph 顺序 | 29,063 / 完全相同 | 29,063 / 完全相同 |
 | cmap 码位映射 | 29,093 / 完全一致 | 29,093 / 完全一致 |
 
-## 复现步骤
 
+## 复现步骤
 ```bash
 # 1) 下载官方字体
 curl -sSL -A "Mozilla/5.0" -o canger-jinkai05-W04.ttf \
