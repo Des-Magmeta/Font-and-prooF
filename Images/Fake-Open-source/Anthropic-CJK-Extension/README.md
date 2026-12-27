@@ -80,7 +80,7 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 
 要点：
 - OPPO 4.0 默认实例（`wght=400`）的 CJK 字形实测不是 1000 步进，而是 **994**（如 `uni4E00`、`uni9AA8` 的 `hmtx` 均为 `(994, lsb)`），乘 2 后正好是成品里的 1988。
-- OPPO-TC 的 14,490 个码位全部落在 BMP；其 `uni9AA8`（骨）与 SC 轮廓不同（SC 的 hmtx 为 `(994, 90)`，TC 为 `(994, 88)`），与仓库声称“繁体来自 4.0 TC”相符。
+- OPPO-TC 的 14,490 个码位全部落在 BMP；其 `uni9AA8`（骨）与 SC 轮廓不同（SC 的 hmtx 为 `(994, 90)`，TC 为 `(994, 88)`），与仓库声称「繁体来自 4.0 TC」相符。
 - Anthropic 两枚源文件本身**也没有** ID 0 版权行、ID 13/14 许可字段（只有 ID 8 `BSPK LLC`、ID 9 `BSPK x Geist x Anthropic`、ID 25 `AnthropicSansVariable` 等）。
 
 #### 成品主字体与 Anthropic 静态母本的表级对照
@@ -103,7 +103,7 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 | `name` | 901 / `2ddfa73c` | 632 / `3a817184` | 913 / `9a3436c7` | 见 §4 |
 | `post` | 507,999 / `73791927` | 5,623 / `0fa297ed` | 293,208 / `c1b7b440` | 重建 |
 
-其余八枚成品同样没有任何一张表与 OPPO 源逐字节相同（OPPO 的表带 UPM 1000 与 gvar，成品是 UPM 2000 的合并静态字体），**表级逐字节相同只出现在继承自 Anthropic Sans 的 `GDEF` / `GPOS` / `STAT` 三张表**（九枚全同）。这说明成品不是 OPPO 字体的“改名换壳”，而是把 OPPO 轮廓重绘进 Anthropic Sans 骨架后的衍生合并字体。
+其余八枚成品同样没有任何一张表与 OPPO 源逐字节相同（OPPO 的表带 UPM 1000 与 gvar，成品是 UPM 2000 的合并静态字体），**表级逐字节相同只出现在继承自 Anthropic Sans 的 `GDEF` / `GPOS` / `STAT` 三张表**（九枚全同）。这说明成品不是 OPPO 字体的「改名换壳」，而是把 OPPO 轮廓重绘进 Anthropic Sans 骨架后的衍生合并字体。
 
 #### 全局度量与构建时间线
 
@@ -119,16 +119,16 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 | A-FS-Full / A-Kai-Full | 2026-12-16 05:56:01 / 05:56:15 | `1a664af` 2026-12-16 14:00:43 |
 
 - 成品沿用了 Anthropic 的垂直度量框架后自行改成 2018 / −704（Anthropic 为 1985 / −515，OPPO 为 928 / −244）；`OS/2.fsType` 由 OPPO 的 8 改为 0，`achVendID` 由 `HNYI` 变为 `UKWN`。
-- 关于 README 第 229 行“提示指令清掉了”：实测 OPPO 可变源本身就没有字形级 hinting——全部 29,409 个非空轮廓的 `program` 指令长度都是 0，且无 `fpgm` / `cvt ` 表（`prep` 仅 8 字节）；成品同样全部为空。该条在 OPPO 这一路没有实际改动对象。
+- 关于 README 第 229 行「提示指令清掉了」：实测 OPPO 可变源本身就没有字形级 hinting——全部 29,409 个非空轮廓的 `program` 指令长度都是 0，且无 `fpgm` / `cvt ` 表（`prep` 仅 8 字节）；成品同样全部为空。该条在 OPPO 这一路没有实际改动对象。
 
-#### 字表规模：九枚并不“都一样”
+#### 字表规模：九枚并不「都一样」
 
 | 组 | 成品 | 字形数 | cmap 码位数 | cmap 子表 |
 |---|---|---:|---:|---|
 | 基础组 | A0、A-TC、A-FS、A-Kai、A-FS-Full、A-Kai-Full | 42,573 | 29,278 | (0,3) f4、(0,4) f12、(3,1) f4、(3,10) f12 |
 | 扩充组 | A-Pan、A-JP、A-KR | **63,860** | **41,208** | 同左四张 |
 
-基础组 42,573 = 693 个非 `s_`/`t_` 字形 + 28,781 个 `s_*` + 13,099 个 `t_*`；扩充组 63,860 = 基础组 + 21,287 个新增的非 `s_`/`t_` 字形（来自 Noto Sans CJK 的假名、Hangul、日韩地域笔形等，名称前缀 `r_*` 等）。这与 README 第 234 行“九枚的码位集合、字形总数、步进与度量都一样”及第 220 行“前五枚的字符覆盖、字形总数、度量完全一致”不符——实际上按 README 自己的分工表顺序，前五枚里的 Pan / JP / KR 就是 63,860 / 41,208 的扩充组。
+基础组 42,573 = 693 个非 `s_`/`t_` 字形 + 28,781 个 `s_*` + 13,099 个 `t_*`；扩充组 63,860 = 基础组 + 21,287 个新增的非 `s_`/`t_` 字形（来自 Noto Sans CJK 的假名、Hangul、日韩地域笔形等，名称前缀 `r_*` 等）。这与 README 第 234 行「九枚的码位集合、字形总数、步进与度量都一样」及第 220 行「前五枚的字符覆盖、字形总数、度量完全一致」不符——实际上按 README 自己的分工表顺序，前五枚里的 Pan / JP / KR 就是 63,860 / 41,208 的扩充组。
 
 ---
 
@@ -142,7 +142,7 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 
 #### 涉事组逐码位结果
 
-“精确 ×2”= 坐标、轮廓端点、on/off-curve 标志、步进全部严格等于对应 OPPO 源字形 ×2；“已换”= 该码位仍映射到 `s_`/`t_` 字形但不是 OPPO 轮廓（被 Noto 或仿宋/楷体替换）；“其他”= `cmap` 中非 `s_`/`t_` 的码位（含 581 个 Anthropic 西文码位，以及 JP/KR/Pan 中的 Noto 新增码位等）。
+「精确 ×2」= 坐标、轮廓端点、on/off-curve 标志、步进全部严格等于对应 OPPO 源字形 ×2；「已换」= 该码位仍映射到 `s_`/`t_` 字形但不是 OPPO 轮廓（被 Noto 或仿宋/楷体替换）；「其他」= `cmap` 中非 `s_`/`t_` 的码位（含 581 个 Anthropic 西文码位，以及 JP/KR/Pan 中的 Noto 新增码位等）。
 
 | 成品 | 字形数 | cmap | SC 精确 ×2（`s_`） | `s_` 已换 | TC 精确 ×2（`t_`） | `t_` 已换 | 其他 cmap 码位 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -161,7 +161,7 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 - **TC 侧 0 误差**：A-TC 中 13,099 个 `t_` 码位全部严格等于 OPPO-TC ×2，差异 0。A0 的 `cmap` 里有 2 个码位（U+FA0C、U+FA0D）默认指向 `t_`，同样精确 ×2；A0 里另外 13,097 个未被 `cmap` 引用的 `t_uniXXXX` 字形经 GSUB `ss01` / `locl` 切换使用，**13,097/13,097 也全部严格等于 OPPO-TC ×2**。所以 A0 实际含有的 13,099 个 `t_` 字形全部来自 OPPO-TC，只是其中 13,097 个藏在 GSUB 里。
 - **覆盖完整**：OPPO-SC 的 29,198 个码位在 A0 里全部存在（0 缺失）；其中 28,695 个用 OPPO 轮廓，503 个改由 Anthropic Sans 自己的字形承担（ASCII 95 个、Latin-1 Supplement、拉丁扩展 A/B、希腊/组合音符及若干标点、数学符号等）。OPPO-TC 的 14,490 个码位在 A-TC 里也全部存在（0 缺失）：13,099 个 `t_`、888 个 `s_`（与 SC 相同的字形）、503 个 Anthropic 西文。
 - **非 CJK 补位**：除汉字外，成品在 Anthropic Sans 未覆盖的码位上直接使用 OPPO 轮廓 ×2。这体现在若干 `s_` 的步进并非 1988：28,695 个 `s_` 码位中 28,181 个步进是 1988，**514 个是 OPPO 比例步进的 ×2**（489 个在 U+2E80 以下：西里尔 178、组合音符、拉丁扩展、希腊等；另有 25 个在 U+FE50–U+FE66 小型变体标点）；例如 U+018F 为 749×2 = 1498、U+01A0 为 747×2 = 1494，共 201 种非 1988 步进，最大 3334，另有 7 个零宽组合字形。
-- **风格分支仍大量含 OPPO 轮廓**：A-FS 有 17,537 个 `s_` 码位是 OPPO-SC ×2（占其 28,695 个 `s_` 码位的 61.1%）；A-Kai 有 964 个；A-FS-Full 16,983 个；A-Kai-Full 756 个。也就是说“仿宋/楷体已替换汉字轮廓”并不完全，未覆盖码位仍保留 OPPO 黑体轮廓，且这些字与 OFL 声明混在同一份 `glyf` 表里。
+- **风格分支仍大量含 OPPO 轮廓**：A-FS 有 17,537 个 `s_` 码位是 OPPO-SC ×2（占其 28,695 个 `s_` 码位的 61.1%）；A-Kai 有 964 个；A-FS-Full 16,983 个；A-Kai-Full 756 个。也就是说「仿宋/楷体已替换汉字轮廓」并不完全，未覆盖码位仍保留 OPPO 黑体轮廓，且这些字与 OFL 声明混在同一份 `glyf` 表里。
 - 说明：A-JP / A-KR 中 `s_` 精确命中 19,885 / 19,871 个，剩余码位改由 Noto 地域字形承担，本报告未复核 Noto 部分。
 
 #### 西文侧核对
@@ -208,9 +208,9 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 | `Noto` | 0 | 0 | 0（A-JP/KR/Pan 为 1） | 0 |
 
 - 主五枚的二进制里**完全找不到 OPPO 的版权声明**（`© 2019-2024 by OPPO`、`All rights reserved` 均为 0 命中），OPPO 字样只出现在 ID 3 的一句来源描述里。
-- 风格四枚加上 ID 0 / 13 / 14 后仍不含 OPPO 版权行，也没有 `Guangdong OPPO` / 许可协议文本；ID 13 却把“CJK outlines”整体描述为 SIL OFL 1.1——而它们仍分别含 17,537 / 964 / 16,983 / 756 个 OPPO 轮廓码位。
-- 仓库内没有任何 OPPO 许可文件：对全仓库（除 `.git`）搜 `Guangdong OPPO` / `OPPO Sans Fonts License Agreement` / `OPPO Sans 4.0 License Notice` 均为 0 命中；`FONT-NOTICES.md` 与 `README.md` 只以“以原始条款为准”一句带过。仓库随附的许可全文只有 `OFL-1.1-NOTO.txt`、`OFL-1.1.txt`、`OFL-NUOKAI.txt` 三份 OFL。
-- 附带缺陷：A-JP / A-KR / A-Pan 的 Windows 平台（platform 3）name ID 17 记录内容是字面量 `b'Regular'`（应为 `Regular`），来源是 `scripts/build_pancjk.py` 第 271 行 `r.string = b'Regular'` 把 `bytes` 当 UTF-16BE 字符串写入；同脚本第 272–275 行试图改 name ID 0，但基底 A0 根本没有 nameID 0 记录，所以 JP/KR/Pan 未能写入任何 ID 0 署名——这也解释了为何 `FONT-NOTICES.md` 第 67 行“字体内 name 表 ID 0 已写入 Adobe 署名”在二进制中不成立（三枚都没有 ID 0，也没有任何 `Adobe` 字样，只有 ID 3 的 `Noto Sans CJK (OFL)`）。
+- 风格四枚加上 ID 0 / 13 / 14 后仍不含 OPPO 版权行，也没有 `Guangdong OPPO` / 许可协议文本；ID 13 却把「CJK outlines」整体描述为 SIL OFL 1.1——而它们仍分别含 17,537 / 964 / 16,983 / 756 个 OPPO 轮廓码位。
+- 仓库内没有任何 OPPO 许可文件：对全仓库（除 `.git`）搜 `Guangdong OPPO` / `OPPO Sans Fonts License Agreement` / `OPPO Sans 4.0 License Notice` 均为 0 命中；`FONT-NOTICES.md` 与 `README.md` 只以「以原始条款为准」一句带过。仓库随附的许可全文只有 `OFL-1.1-NOTO.txt`、`OFL-1.1.txt`、`OFL-NUOKAI.txt` 三份 OFL。
+- 附带缺陷：A-JP / A-KR / A-Pan 的 Windows 平台（platform 3）name ID 17 记录内容是字面量 `b'Regular'`（应为 `Regular`），来源是 `scripts/build_pancjk.py` 第 271 行 `r.string = b'Regular'` 把 `bytes` 当 UTF-16BE 字符串写入；同脚本第 272–275 行试图改 name ID 0，但基底 A0 根本没有 nameID 0 记录，所以 JP/KR/Pan 未能写入任何 ID 0 署名——这也解释了为何 `FONT-NOTICES.md` 第 67 行「字体内 name 表 ID 0 已写入 Adobe 署名」在二进制中不成立（三枚都没有 ID 0，也没有任何 `Adobe` 字样，只有 ID 3 的 `Noto Sans CJK (OFL)`）。
 
 ---
 
@@ -232,7 +232,7 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 - 用 `FT_LOAD_NO_HINTING | FT_LOAD_RENDER` 重测单字形 `永`：24 px 与 96 px 下两次渲染的位图宽高、`bitmap_left`、`bitmap_top`、`advance` 完全一致；灰度总量 96 px 为 555,343 vs 555,337（差 6 / 555,337，0.001%），24 px 为 34,786 vs 34,968（0.5%），差异来自 26.6 固定点舍入（两字体 upem 分母不同）。
 - 结论：
   - 默认渲染**不**逐像素相同，关闭 hinting 后几何等价；
-  - 矢量轮廓与步进的严格一致（§3）才是证据本体；本报告不主张“渲染逐像素相同”。这与 TingLuWenKai 案例（glyf 逐字节相同、渲染逐像素相同）的技术形态不同，本案的等价关系是“坐标严格 ×2”，不是“同一个 glyf 表”。
+  - 矢量轮廓与步进的严格一致（§3）才是证据本体；本报告不主张「渲染逐像素相同」。这与 TingLuWenKai 案例（glyf 逐字节相同、渲染逐像素相同）的技术形态不同，本案的等价关系是「坐标严格 ×2」，不是「同一个 glyf 表」。
 
 #### 覆盖与链式取证
 - OPPO-SC `cmap` 29,198 个码位在 A0 中覆盖率 100%（0 缺失）；OPPO-TC `cmap` 14,490 个码位在 A-TC 中覆盖率 100%（0 缺失）。
@@ -244,7 +244,7 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 #### OPPO Sans 4.0 随包许可
 文件：`OPPO Sans 4.0 License Notice.txt`，`Copyright 2024 Guangdong OPPO Mobile Telecommunications Corp., Ltd.`，SHA-256 `b013f80f...`。
 
-- 授权句：`… grant YOU a non-transferable, non-exclusive, royalty-free, revocable, worldwide copyright license to use, copy, merge, embed, bundle, redistribute and/or sell unmodified copies of OPPO Sans Fonts with any software except for fonts software, subject to the following conditions`——注意是 **unmodified copies**、**revocable**，且允许的载体是“any software **except for fonts software**”。
+- 授权句：`… grant YOU a non-transferable, non-exclusive, royalty-free, revocable, worldwide copyright license to use, copy, merge, embed, bundle, redistribute and/or sell unmodified copies of OPPO Sans Fonts with any software except for fonts software, subject to the following conditions`——注意是 **unmodified copies**、**revocable**，且允许的载体是「any software **except for fonts software**」。
 - 条件 1：`YOU shall make a prominent notice in the software to state that OPPO Sans Fonts are used.`
 - 条件 2：`YOU may not make any modifications to OPPO Sans Fonts or any of their individual components.`
 - 条件 3：`Neither OPPO Sans Fonts nor any of their individual components may be redistributed or sold in a stand-alone base. This limitation does not apply to any work created by using OPPO Sans Fonts.`
@@ -257,20 +257,20 @@ GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
 
 | 仓库陈述 | 二进制事实 |
 |---|---|
-| README 第 7 行“把 OPPO Sans 4.0 的简体中文字形、OPPO Sans 4.0 TC 的繁体字形，按比例搬到 Anthropic Sans 的坐标里” | **属实**：SC 28,695 个码位、TC 13,099 个码位严格 ×2，0 差异；12 个码位之外的共 13,097 个非 cmap `t_` 也全部 ×2 |
-| README 第 181 行“OPPO Sans 与 Noto Sans CJK 都是 1000 格，所以中文轮廓整体乘了 2 才搬过来” | **大字属实，口子不全**：UPM 1000 → 2000、CJK 步进 994×2 = 1988 属实；但 28,695 个 `s_` 码位中 514 个是比例步进 ×2（见 §3.2），不是所有轮廓都落在 1988 格 |
-| README 第 226 行“西文一个点没动。拉丁字形、原有的 `aalt`、`case`、`liga`、`frac`、`tnum` 等特性都保留着” | **基本属实**：693/693 非 `s_`/`t_` 字形轮廓与步进逐点一致，`GDEF` / `GPOS` / `STAT` 校验和一致；`GSUB` 原 23 个 lookup 保留并追加 lookup 23（`ss01` / `locl`，13,097 对 `s_*→t_*`），README 也说明了这一点 |
-| README 第 220 行“前五枚的字符覆盖、字形总数、度量完全一致” | **不成立**：按分工表顺序前五枚为 A0、A-TC、A-Pan、A-JP、A-KR；A-Pan / A-JP / A-KR 为 63,860 字形 / 41,208 码位，A0 / A-TC 为 42,573 / 29,278；与 README 第 170–173 行自己的表也矛盾 |
-| README 第 234 行“九枚的码位集合、字形总数、步进与度量都一样” | **不成立**：同上的 42,573 / 29,278 与 63,860 / 41,208 两组差异，码位集合与字形数都不同 |
-| README 第 224 行“非基本平面只收录了上游 OPPO Sans 4.0 已有的 202 个字” | **属实**：OPPO-SC 的 cmap 中非 BMP 码位正好 202 个（其中 CJK 扩展 B 区 42 个）；TC 无非 BMP |
-| README 第 229 行“提示指令清掉了。中文轮廓缩放后，原本为 1000 格写的 hinting 不再适用，已替换为空指令” | OPPO 可变源的全部 29,409 个非空字形指令长度都是 **0**，且没有 `fpgm` / `cvt ` 表；成品同样为 0。这一条在 OPPO 部分没有实际被清除的指令（Noto/仿宋/楷体路径未核查） |
-| `FONT-NOTICES.md` 第 67 行“随字体分发时必须附上 OFL 许可文本与原始版权声明；字体内 `name` 表 ID 0 已写入 Adobe 署名” | **对 Noto 部分不成立**：A-JP / A-KR / A-Pan 的 `name` 表**没有 ID 0**，整文件也没有 `Adobe` 字样，只有 ID 3 的 `Noto Sans CJK (OFL)`；原因见 §4.2 的 `build_pancjk.py` 第 272 行只改已有记录、基底无 ID 0 |
-| `STYLE-BRANCHES.md` 第 47 / 49 行、`FULLSTYLE.md` 第 44 / 46 行：“OPPO Sans 4.0 兜底骨架……权利归各自权利人……不替它们声称 MIT 或 OFL”；“含 OFL 字形的衍生字体……须以 OFL 1.1 授权”；`name` 表 ID 0/13 声明 CJK outlines 为 SIL OFL 1.1 | 成品确实仍有大量 OPPO 轮廓（17,537 / 964 / 16,983 / 756 个码位），ID 13 却把“CJK outlines”整体声明为 OFL 1.1；ID 0 虽写“OPPO Sans 4.0 fallback outlines; rights remain with their respective holders”，但**不含 OPPO 的版权行与协议文本**。声明权利归上游，不等于取得把上游轮廓纳入 OFL 衍生字的权利 |
-| README 第 296 / 302 行、`FONT-NOTICES.md` 第 72–73 行：“能否使用、能否再分发、能否商用，请以那两套字体的原始条款为准”“三路明确的 OFL 1.1，加两路以上游条款为准” | 仓库没有附 OPPO 协议原文，也没有任何材料说明已获 OPPO 授权；而按 §6.1 的原始条款，本案的合并、改 UPM、改 `fsType`、生成衍生字体并公开发布，本身就很难落入“unmodified copies”的许可范围 |
-| README 第 236 行“可复现的构建脚本在 `scripts/build_pancjk.py`” | **只能复现局部**：`scripts/` 只有 `build_pancjk.py`、`build_style_branches.py`、`build_fullstyle_branches.py` 三个构建脚本，输入都指向已存在的 `AnthropicSans-Regular-CJK.ttf` 或 `/data/workspace`、`/usr/share/fonts/...`；从 Anthropic Sans + OPPO Sans 生成基底 A0 / A-TC 的脚本不在仓库、也不在 git 历史中；上游字体二进制同样不在仓库中 |
+| README 第 7 行「把 OPPO Sans 4.0 的简体中文字形、OPPO Sans 4.0 TC 的繁体字形，按比例搬到 Anthropic Sans 的坐标里」 | **属实**：SC 28,695 个码位、TC 13,099 个码位严格 ×2，0 差异；12 个码位之外的共 13,097 个非 cmap `t_` 也全部 ×2 |
+| README 第 181 行「OPPO Sans 与 Noto Sans CJK 都是 1000 格，所以中文轮廓整体乘了 2 才搬过来」 | **大字属实，口子不全**：UPM 1000 → 2000、CJK 步进 994×2 = 1988 属实；但 28,695 个 `s_` 码位中 514 个是比例步进 ×2（见 §3.2），不是所有轮廓都落在 1988 格 |
+| README 第 226 行「西文一个点没动。拉丁字形、原有的 `aalt`、`case`、`liga`、`frac`、`tnum` 等特性都保留着」 | **基本属实**：693/693 非 `s_`/`t_` 字形轮廓与步进逐点一致，`GDEF` / `GPOS` / `STAT` 校验和一致；`GSUB` 原 23 个 lookup 保留并追加 lookup 23（`ss01` / `locl`，13,097 对 `s_*→t_*`），README 也说明了这一点 |
+| README 第 220 行「前五枚的字符覆盖、字形总数、度量完全一致」 | **不成立**：按分工表顺序前五枚为 A0、A-TC、A-Pan、A-JP、A-KR；A-Pan / A-JP / A-KR 为 63,860 字形 / 41,208 码位，A0 / A-TC 为 42,573 / 29,278；与 README 第 170–173 行自己的表也矛盾 |
+| README 第 234 行「九枚的码位集合、字形总数、步进与度量都一样」 | **不成立**：同上的 42,573 / 29,278 与 63,860 / 41,208 两组差异，码位集合与字形数都不同 |
+| README 第 224 行「非基本平面只收录了上游 OPPO Sans 4.0 已有的 202 个字」 | **属实**：OPPO-SC 的 cmap 中非 BMP 码位正好 202 个（其中 CJK 扩展 B 区 42 个）；TC 无非 BMP |
+| README 第 229 行「提示指令清掉了。中文轮廓缩放后，原本为 1000 格写的 hinting 不再适用，已替换为空指令」 | OPPO 可变源的全部 29,409 个非空字形指令长度都是 **0**，且没有 `fpgm` / `cvt ` 表；成品同样为 0。这一条在 OPPO 部分没有实际被清除的指令（Noto/仿宋/楷体路径未核查） |
+| `FONT-NOTICES.md` 第 67 行「随字体分发时必须附上 OFL 许可文本与原始版权声明；字体内 `name` 表 ID 0 已写入 Adobe 署名」 | **对 Noto 部分不成立**：A-JP / A-KR / A-Pan 的 `name` 表**没有 ID 0**，整文件也没有 `Adobe` 字样，只有 ID 3 的 `Noto Sans CJK (OFL)`；原因见 §4.2 的 `build_pancjk.py` 第 272 行只改已有记录、基底无 ID 0 |
+| `STYLE-BRANCHES.md` 第 47 / 49 行、`FULLSTYLE.md` 第 44 / 46 行：「OPPO Sans 4.0 兜底骨架……权利归各自权利人……不替它们声称 MIT 或 OFL」；「含 OFL 字形的衍生字体……须以 OFL 1.1 授权」；`name` 表 ID 0/13 声明 CJK outlines 为 SIL OFL 1.1 | 成品确实仍有大量 OPPO 轮廓（17,537 / 964 / 16,983 / 756 个码位），ID 13 却把「CJK outlines」整体声明为 OFL 1.1；ID 0 虽写「OPPO Sans 4.0 fallback outlines; rights remain with their respective holders」，但**不含 OPPO 的版权行与协议文本**。声明权利归上游，不等于取得把上游轮廓纳入 OFL 衍生字的权利 |
+| README 第 296 / 302 行、`FONT-NOTICES.md` 第 72–73 行：「能否使用、能否再分发、能否商用，请以那两套字体的原始条款为准」「三路明确的 OFL 1.1，加两路以上游条款为准」 | 仓库没有附 OPPO 协议原文，也没有任何材料说明已获 OPPO 授权；而按 §6.1 的原始条款，本案的合并、改 UPM、改 `fsType`、生成衍生字体并公开发布，本身就很难落入「unmodified copies」的许可范围 |
+| README 第 236 行「可复现的构建脚本在 `scripts/build_pancjk.py`」 | **只能复现局部**：`scripts/` 只有 `build_pancjk.py`、`build_style_branches.py`、`build_fullstyle_branches.py` 三个构建脚本，输入都指向已存在的 `AnthropicSans-Regular-CJK.ttf` 或 `/data/workspace`、`/usr/share/fonts/...`；从 Anthropic Sans + OPPO Sans 生成基底 A0 / A-TC 的脚本不在仓库、也不在 git 历史中；上游字体二进制同样不在仓库中 |
 
 #### 权利管理信息（RMI）变动
-- OPPO-SC / OPPO-TC 的 `name` ID 0 版权行在五枚主成品（A0、A-TC、A-JP、A-KR、A-Pan）中被完全移除，在四枚风格成品中被替换为不提 OPPO 版权的 OFL 声明；OPPO 字样仅剩 ID 3（主五枚）或“fallback outlines”一句（风格四枚）。
+- OPPO-SC / OPPO-TC 的 `name` ID 0 版权行在五枚主成品（A0、A-TC、A-JP、A-KR、A-Pan）中被完全移除，在四枚风格成品中被替换为不提 OPPO 版权的 OFL 声明；OPPO 字样仅剩 ID 3（主五枚）或「fallback outlines」一句（风格四枚）。
 - `OS/2.fsType` 由 OPPO 的 `8`（Editable embedding）改为 `0`（Installable embedding），九枚无一保留。
 - 九枚成品同时把家族名、PostScript 名、unique ID 全部改写为 Anthropic Sans CJK 系列；`achVendID` 由 `HNYI` 改为 `UKWN`。
 
@@ -310,16 +310,16 @@ uv venv fontvenv && uv pip install --python fontvenv/bin/python fonttools pillow
    - 其余分支（JP/KR/Pan 的假名/Hangul/地域笔形、仿宋/楷体及 Full 分支）是在这层基底上继续叠加 Noto、朱雀仿宋、糯楷等字形或替换（本轮未逐一核对 OFL 母本），但**即便在仿宋/楷体分支，仍分别保留 17,537 / 964 / 16,983 / 756 个 OPPO 轮廓码位**。
 2. **OPPO Sans 许可风险很高，且是直接命中的合同条款问题（非法律意见）**：
    - **修改 / 演绎**：条件 2 明文禁止对 OPPO Sans 或其任何组件做修改；成品把轮廓 ×2、改名并入、重算度量与 `fsType`、生成衍生字体，均属修改/演绎。
-   - **去除权利管理信息与许可文本**：条件 1 要求显著声明使用 OPPO Sans，条件 4 要求任何副本保留版权声明与协议；五枚主成品删除了版权行、四枚风格成品也不含 OPPO 版权行，全部九枚和仓库都没有随附 OPPO 协议。主成品仅 ID 3 一句来源说明，难以满足“prominent notice”。
+   - **去除权利管理信息与许可文本**：条件 1 要求显著声明使用 OPPO Sans，条件 4 要求任何副本保留版权声明与协议；五枚主成品删除了版权行、四枚风格成品也不含 OPPO 版权行，全部九枚和仓库都没有随附 OPPO 协议。主成品仅 ID 3 一句来源说明，难以满足「prominent notice」。
    - **字体软件再分发**：条件 3 与授权句把允许的再分发限定为随非字体软件分发**未修改副本**，并禁止对字体或其组件单独再分发；九枚成品本身就是包含完整 OPPO 轮廓的字体文件，并通过 GitHub 仓库与 Releases 公开分发。
    - **自动终止**：协议第 3 条规定违反即自动终止授权；且授权本身是 revocable。一旦终止，继续分发即失去任何许可依据。
-   - 仓库自述“能否使用以原始条款为准”只是风险提示，既不能替代授权，也不能使已经完成的修改与再许可行为合规。
-3. **Anthropic Sans 侧的权利风险**：Anthropic Sans 是 Anthropic 的专有品牌字体（`BSPK x Geist x Anthropic`），没有公开授权；镜像仓库 `anthropic-fonts` 自身也写明“personal use only / 权利归 Anthropic / 无 LICENSE”。九枚成品照搬其 693 个字形与核心 OpenType 表并公开分发，是否得到 Anthropic 许可同样缺乏依据；仓库文档承认“西文字形来自 Anthropic Sans……以原始条款为准”，未给出授权文件。
+   - 仓库自述「能否使用以原始条款为准」只是风险提示，既不能替代授权，也不能使已经完成的修改与再许可行为合规。
+3. **Anthropic Sans 侧的权利风险**：Anthropic Sans 是 Anthropic 的专有品牌字体（`BSPK x Geist x Anthropic`），没有公开授权；镜像仓库 `anthropic-fonts` 自身也写明「personal use only / 权利归 Anthropic / 无 LICENSE」。九枚成品照搬其 693 个字形与核心 OpenType 表并公开分发，是否得到 Anthropic 许可同样缺乏依据；仓库文档承认「西文字形来自 Anthropic Sans……以原始条款为准」，未给出授权文件。
 4. **OFL 声明与再许可问题**：仿宋/楷体及两个 Full 分支的 `name` ID 0/13/14 与 `README.md` / `STYLE-BRANCHES.md` / `FULLSTYLE.md` 宣称衍生字以 SIL OFL 1.1 授权，但 OFL 授权只能覆盖权利人有资格授权的 OFL 部分（Noto、朱雀仿宋、糯楷等）；把仍含成千上万个 OPPO 轮廓和全部 Anthropic Sans 骨架的整枚字体声明为 OFL 1.1 衍生字，超出了仓库作者可授权的范围。
 5. **保留条件**：
-   - 最终法律定性仍取决于仓库作者是否持有 OPPO / Anthropic 的书面授权、转让或豁免；公开仓库中未见任何此类文件，OPPO 随包协议文本与二进制中的版权行/元数据变动与“已获授权”的常见做法也不一致。
+   - 最终法律定性仍取决于仓库作者是否持有 OPPO / Anthropic 的书面授权、转让或豁免；公开仓库中未见任何此类文件，OPPO 随包协议文本与二进制中的版权行/元数据变动与「已获授权」的常见做法也不一致。
    - 即使仅按 OFL 审视 Noto/朱雀仿宋/糯楷部分，也需要保留对应上游版权与许可文本，并且不得把非 OFL 上游轮廓一并纳入 OFL 声明；仓库对 Noto 的 ID 0 署名（JP/KR/Pan）在成品里缺失，已在 §4.2 指出。
    - 本报告是对公开二进制与公开文档的技术比对与分析，不构成正式法律意见；如涉及投诉/下架/谈判，建议保存官方 zip（SC/TC 与本报告哈希）、成品文件、git 提交记录、仓库文档与对比脚本作为证据，并咨询执业律师或通过平台渠道处理。
 
-报告完成时间：Dec 23, 2026
+报告完成时间：Dec 23, 2026  
 主要编者：[@diaowinner](https://github.com/diaowinner)
