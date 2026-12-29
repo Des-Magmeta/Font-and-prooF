@@ -3,7 +3,7 @@
 GitHub 项目 `Euphrosina/AnthropicSans-CJK-Extention` 疑似未经授权使用「OPPO Sans」并以 Apache 2.0 / SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
 
 ## 项目情况
-GitHub 仓库：github.com/Euphrosina/AnthropicSans-CJK-Extension
+GitHub 仓库：https://github.com/Euphrosina/AnthropicSans-CJK-Extension  
 当前主分支 commit：`1a664afd556265579c9a2edc138ae8d974ae181f`（2026-12-21）
 仓库内直接包含涉事字体文件：
 - `AnthropicSans-Regular-CJK.ttf`
