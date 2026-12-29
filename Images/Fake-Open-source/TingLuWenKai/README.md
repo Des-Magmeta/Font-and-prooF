@@ -3,7 +3,14 @@
 GitHub 项目 `Euphrosina/TingLuWenKai` 疑似未经授权使用「仓耳今楷 05 W03」「仓耳今楷 05 W04」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
 
 ## 项目情况
-GitHub 仓库：https://github.com/Euphrosina/TingLuWenKai
+> [!CAUTION]
+> **BAD NEWS 悲报：**  
+> It's found and estimated that the original repository was deleted or hidden in 29 Dec 2026, 16:50 (UTC) or earlier. The archived repository is now added and redirected.   
+> 原存储库已被删除或隐藏，推测删除于 2026 年 12 月 30 日 00:50 (UTC+8) 或者更早。备份版本链接已新增并重定向。
+
+~~原始 GitHub 仓库：[https://github.com/Euphrosina/TingLuWenKai]~~（12 月 30 日已被删除或隐藏）  
+
+Fork 备份仓库：https://github.com/Scratchbin/TingLuWenKai-archive-261226-1
 
 当前主分支 commit：`30104b69b47d11255fc0b2c025a37ba046244baa`（2026-12-23）
 
@@ -298,3 +305,7 @@ PY
 ## 行为性质评价（个人观点，仅供参考）
 - 该博主将商业需授权的字体稍作修改，调整字体信息，即当作开源字体，并以 OFL 协议发布，此举不仅违反 OFL 协议相关内容，更是侵犯了原版权方的著作权。此专栏的编者对此行为表示强烈抵制！
 - 在字体爱好者曾通过相关视频评论区、仓库 Issue 等途径揭露此问题后，评论均被删除，Issue 功能被关闭。尽管在 Issue 功能关闭前收到回复，亦有邮箱记录留痕，但其回复语言有明显 AI 风格，态度不端，明显敷衍。由此可见，该博主对此问题不仅毫不关心，甚至用 AI 接管大脑，试图让使用者在收到版权方的律师函后售后无门，其心可诛！
+
+完成时间：Dec 23, 2026
+最近更新：Dec 30, 2026
+共同编者：[@Haresora](https://github.com/Haresora)、[@diaowinner][@Haresora](https://github.com/diaowinner)
