@@ -7,17 +7,17 @@
 > [!NOTE]
 > **FAST NEWS 速报：**（更新于 2026-12-30）  
 > It's found that relative video has been hidden since 30 Dec 2026, 08:11 (UTC) or earlier.  
-> Despite hidden video, we archived videos with relative information, retaining evidence genuinely existed in this incident.
+> Despite hidden video, we archived this with relative information, retaining evidence genuinely existed in this incident.
 >   
 > 编者发现，始于最晚 2026/12/30 16:11 (UTC+8)，该项目相关视频已被设为仅自己可见。  
 > 尽管涉事视频在后续被隐藏，涉事视频及其相关信息已存档，以保留证据真实存在于此事件。
 
 # 虚假开源字体事件之「汀鹭文楷」
 ## 简介
-GitHub 项目 `Euphrosina/TingLuWenKai` 疑似未经授权使用「仓耳今楷 05 W03」「仓耳今楷 05 W04」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。 
+GitHub 项目 `Euphrosina/TingLuWenKai` 疑似未经授权使用「仓耳今楷 05 W03」「仓耳今楷 05 W04」并以 SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。在 2026 年 11 月 28 日发表相关视频曝光后，该项目仓库被自主删除，目前原链接已失效。 
 
 ## 项目情况
-~~原始 GitHub 仓库：[https://github.com/Euphrosina/TingLuWenKai]~~（12 月 30 日已被删除或隐藏）  
+~~原始 GitHub 仓库：[https://github.com/Euphrosina/TingLuWenKai]~~（12 月 29 日已被删除）  
 
 Fork 备份仓库：https://github.com/Scratchbin/TingLuWenKai-archive-261226-1
 
@@ -300,7 +300,7 @@ PY
 
 ## 公开传播情况
 哔哩哔哩（下称「B 站」）上另有一条该字体的宣传短片：
-- 链接：https://www.bilibili.com/video/BV1YcUfz4ESj
+- 链接：~~[https://www.bilibili.com/video/BV1YcUfz4ESj]~~（已失效）
 - UP 主：与我短暂相爱；发布时间：2026-12-21 17:54（UTC+8）；时长约 1 分 37 秒
 - 视频简介提及：
   > 「汀鹭文楷」是一支开源中文手写楷体，由穗穗念制作……许可：SIL OFL 1.1，保留字名「汀鹭文楷」「TingLuWenKai」，可免费使用、修改与原样分发……  
@@ -315,6 +315,6 @@ PY
 - 该博主将商业需授权的字体稍作修改，调整字体信息，即当作开源字体，并以 OFL 协议发布，此举不仅违反 OFL 协议相关内容，更是侵犯了原版权方的著作权。此专栏的编者对此行为表示强烈抵制！
 - 在字体爱好者曾通过相关视频评论区、仓库 Issue 等途径揭露此问题后，评论均被删除，Issue 功能被关闭。尽管在 Issue 功能关闭前收到回复，亦有邮箱记录留痕，但其回复语言有明显 AI 风格，态度不端，明显敷衍。由此可见，该博主对此问题不仅毫不关心，甚至用 AI 接管大脑，试图让使用者在收到版权方的律师函后售后无门，其心可诛！
 
-完成时间：Dec 23, 2026  
+初版完成：Dec 23, 2026  
 最近更新：Dec 30, 2026  
 共同编者：[@Haresora](https://github.com/Haresora)、[@diaowinner](https://github.com/diaowinner)
