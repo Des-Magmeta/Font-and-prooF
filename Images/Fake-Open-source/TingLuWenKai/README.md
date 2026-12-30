@@ -7,9 +7,9 @@
 > [!NOTE]
 > **FAST NEWS 速报：**（更新于 2026-12-30）  
 > It's found that the sections for [*danmaku*s](https://en.wikipedia.org/wiki/Danmaku_subtitling) and comments of related video(s) have been closed since 29 Dec 2026, 00:54 (UTC) or earlier.  
-> To avoid that the related videos being deleted or hidden, we are taking measures to archive videos with related informations, retaining evidence genuinely exists/-ed in this incident.
-> 
-> 据部分网友反馈，自 2026 年 12 月 29 日 08:54 (UTC+8) 起，该项目所涉相关视频弹幕及评论区已被关闭。  
+> To avoid related videos being deleted or hidden, we are taking measures to archive videos with related informations, retaining evidence genuinely exists/-ed in this incident.
+>   
+> 据据部分人反馈，始于最晚 2026/12/29 08:54 UTC+8 (00:54 UTC), 该项目相关视频的弹幕及评论区已被关闭。  
 > 为防止涉事视频在后续被删除或隐藏，我们将存档涉事视频及其相关信息以保留证据真实存在于此事件。
 
 # 虚假开源字体事件之「汀鹭文楷」
