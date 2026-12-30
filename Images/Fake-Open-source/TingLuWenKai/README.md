@@ -1,16 +1,16 @@
 > [!CAUTION]
 > **BAD NEWS 悲报：**  
-> It's found and estimated that the original repository was deleted or hidden in 29 Dec 2026, 16:50 (UTC) or earlier. The archived repository is now added and redirected.  
+> It's found that the original repository was deleted or hidden in 29 Dec 2026, 16:50 (UTC). (Probably) it was deleted around 4:00 (UTC), according to original author. The backup repository is now added and redirected.  
 >   
-> 原存储库已被删除或隐藏，推测删除于 2026 年 12 月 30 日 00:50 (UTC+8) 或者更早。备份版本链接已新增并重定向。
+> 原存储库在 2026 年 12 月 30 日 00:50 (UTC+8) 时被发现已删除或隐藏。根据作者自述，删除于 2026 年 12 月 29 日中午 (UTC+8) 。备份版本链接已新增并重定向。
 
 > [!NOTE]
 > **FAST NEWS 速报：**（更新于 2026-12-30）  
-> It's found that danmaku and comment of related video(s) have been closed since 29 Dec 2026, 00:54 (UTC) or earlier.  
-> To avoid videos deleted or hidden, not found, we'll take measures to archive videos with several information.  
+> It's found that the sections for [*danmaku*s](https://en.wikipedia.org/wiki/Danmaku_subtitling) and comments of related video(s) have been closed since 29 Dec 2026, 00:54 (UTC) or earlier.  
+> To avoid that the related videos being deleted or hidden, we are taking measures to archive videos with related informations, retaining evidence genuinely exists/-ed in this incident.
 > 
 > 据部分网友反馈，自 2026 年 12 月 29 日 08:54 (UTC+8) 起，该项目所涉相关视频弹幕及评论区已被关闭。  
-> 为了防止涉事视频后续被删除或隐藏，我们将采取存档涉事视频及其相关信息，以此保留事件真实存在的证据。
+> 为防止涉事视频在后续被删除或隐藏，我们将存档涉事视频及其相关信息以保留证据真实存在于此事件。
 
 # 虚假开源字体事件之「汀鹭文楷」
 ## 简介
