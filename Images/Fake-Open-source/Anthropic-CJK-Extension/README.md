@@ -1,3 +1,9 @@
+> [!CAUTION]
+> **BAD NEWS 悲报：**  
+> It's found that the original repository was deleted or hidden in 29 Dec 2026, 21:36 (UTC). The backup repository is now added and redirected.  
+>   
+> 原存储库在 2026 年 12 月 30 日 05:36 (UTC+8) 时被发现已删除或隐藏。备份版本链接已新增并重定向。
+
 # 虚假开源字体事件之「Anthropic Sans CJK Extension」
 ## 简介
 GitHub 项目 `Euphrosina/AnthropicSans-CJK-Extention` 疑似未经授权使用「OPPO Sans」并以 Apache 2.0 / SIL OFL 1.1 发布，经群众发现后，曾通过相关视频评论区、仓库 Issue 等途径揭露此问题，但均被删除，Issue 功能被关闭。
@@ -7,7 +13,7 @@ GitHub 项目 `Euphrosina/AnthropicSans-CJK-Extention` 疑似未经授权使用�
 
 Fork 备份仓库：https://github.com/Scratchbin/AnthropicSans-CJK-Extension-Archive-261226-1
 
-当前主分支 commit：`1a664afd556265579c9a2edc138ae8d974ae181f`（2026-12-21）
+当前主分支 commit：`1a664afd556265579c9a2edc138ae8d974ae181f`（2026-12-21）  
 仓库内直接包含涉事字体文件：
 - `AnthropicSans-Regular-CJK.ttf`
 - `AnthropicSans-Regular-CJK-TC.ttf`
