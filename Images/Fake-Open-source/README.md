@@ -19,8 +19,8 @@ GitHub 项目 `Euphrosina/TingLuWenKai`和`Euphrosina/AnthropicSans-CJK-Extentio
 
 > [!NOTE]
 > **FAST NEWS 速报：**（更新于 2026-12-30）  
-> It's found that danmaku and comment of related video(s) have been closed since 29 Dec 2026, 00:54 (UTC) or earlier.  
-> To avoid videos deleted or hidden, not found, we'll take measures to archive videos with several information.  
-> 
-> 据部分网友反馈，自 2026 年 12 月 29 日 08:54 (UTC+8) 起，该项目所涉相关视频弹幕及评论区已被关闭。  
-> 为了防止涉事视频后续被删除或隐藏，我们将采取存档涉事视频及其相关信息，以此保留事件真实存在的证据。
+> It's found that relative video has been hidden since 30 Dec 2026, 08:11 (UTC) or earlier.  
+> Despite hidden video, we archived this with relative information, retaining evidence genuinely existed in this incident.
+>   
+> 编者发现，始于最晚 2026/12/30 16:11 (UTC+8)，该项目相关视频已被设为仅自己可见。  
+> 尽管涉事视频在后续被隐藏，涉事视频及其相关信息已存档，以保留证据真实存在于此事件。
