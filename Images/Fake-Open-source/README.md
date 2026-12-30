@@ -12,9 +12,9 @@ GitHub 项目 `Euphrosina/TingLuWenKai`和`Euphrosina/AnthropicSans-CJK-Extentio
 
 > [!CAUTION]
 > **BAD NEWS 悲报：**  
-> It's found and estimated that the original repository was deleted or hidden in 29 Dec 2026, 16:50 (UTC) or earlier. The archived repository is now added and redirected.  
+> It's found that the original repository was deleted or hidden in 29 Dec 2026, 16:50 (UTC). (Probably) it was deleted around 4:00 (UTC), according to original author. The archived repository is now added and redirected.  
 >   
-> 原存储库已被删除或隐藏，推测删除于 2026 年 12 月 30 日 00:50 (UTC+8) 或者更早。备份版本链接已新增并重定向。
+> 原存储库在 2026 年 12 月 30 日 00:50 (UTC+8) 时被发现已删除或隐藏。根据作者自述，删除于 2026 年 12 月 29 日中午 (UTC+8) 。备份版本链接已新增并重定向。
 
 > [!NOTE]
 > **FAST NEWS 速报：**（更新于 2026-12-30）  
