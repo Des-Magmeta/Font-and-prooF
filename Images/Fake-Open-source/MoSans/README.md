@@ -23,13 +23,13 @@ GitHub 项目 `Euphrosina/MoSans` 疑似未经授权使用非开源字体「Favo
 
 ## 技术比对
 **使用工具：** FontTools 4.40.0、Pillow 13.0.0（FreeType 2.14.3）、Python 3.13 / 3.15
-**原理概述：** FontTools 4.40.0 解析 TrueType 轮廓；轮廓坐标归一化至 1000 UPM 后做逐点哈希比对；另以纯 Python 扫描线算法在 128 ppem 下栅格化（画布 192×256，避免高音符裁切），用位掩码计算 IoU（交并比）、Dice、覆盖率与笔画厚度比。复合字形（addComponent）已展开为真实轮廓后再比对。
+**原理概述：** 使用 FontTools 4.40.0 解析 TrueType 轮廓；轮廓坐标归一化至 1000 UPM 后做逐点哈希比对；另以纯 Python 扫描线算法在 128 ppem 下栅格化（画布 192×256，避免高音符裁切），用位掩码计算 IoU（交并比）、Dice、覆盖率与笔画厚度比。复合字形（addComponent）已展开为真实轮廓后再比对。
 
-## 一、核心结论
+### 一、核心结论
 
 | 结论 | 证据强度 |
 |---|---|
-| **MoSans 的五个字重，其汉字分别原样复制自 MiSans 的五个同名字重**：Light↔Light、Regular↔Regular、Medium↔Medium、Semibold↔Semibold、Bold↔Bold | 决定性（50 组全量逐点哈希 + 像素全等） |
+| **MoSans 的五个字重，其汉字分别原样复制自 MiSans 的五个同名字重** | 决定性（50 组全量逐点哈希 + 像素全等） |
 | **每一对同名字重的 27,781 个汉字全部逐控制点完全一致**，五对合计 **138,905 个汉字字形零差异** | 决定性 |
 | 每对同名字重在 29,571 个共同码位中，**29,096 个（98.394%）轮廓数据完全相同**，五对数值完全相同 | 决定性 |
 | 交叉比对区分度极高：同名字重匹配 **29,096**，非同名匹配仅 **183–185**（相差约 **158 倍**），非同名对的汉字全等数为 **0** | 决定性（5×10 交叉矩阵对角线锐利） |
@@ -39,18 +39,18 @@ GitHub 项目 `Euphrosina/MoSans` 疑似未经授权使用非开源字体「Favo
 | QAlt 版与标准版**字形数据完全相同**（五个字重均如此），仅 Q 字母的 cmap 映射不同 | 决定性（glyf 表字节全等） |
 | **MoSans 的 OFL 1.1 许可声明不能成立**：两个上游来源均明确禁止改编与再分发字体文件，且涉及范围为 MiSans **五个字重的全套汉字**，而非单一字重 | 官方条款原文 + 技术比对（详见第八节） |
 
-**一句话概括**：MoSans 不是"一个母版加机械加粗"，而是把 MiSans 的五个字重整套搬走——每个 MoSans 字重的 27,781 个汉字与 MiSans 同名字重逐控制点完全一致，拉丁部分则取自 Favorit；MiSans 与 Dinamo 的许可协议都明确禁止这种复制、改编与再分发，其自称的开源许可缺乏权利基础。
+MoSans 将 MiSans 的五个字重整套复制，拉丁部分则取自 OpenAI Sans 的原型字体 Favorit；MiSans 与 Dinamo 的许可协议都明确禁止这种复制、改编与再分发，其自称的开源许可缺乏权利基础。
 
 ---
 
-## 二、文件与基础参数
+### 二、文件与基础参数
 
 | 文件 | 字形总数 | cmap 码位 | UPM | 版本 | 厂商 ID | 设计者署名 |
 |---|---|---|---|---|---|---|
 | MoSans-Regular.ttf | 30,463 | 29,636 | 1000 | 1.000（head 1.1） | NONE | 穗穗念 |
 | MoSans-Light / Medium / Semibold / Bold | 30,463 | 29,636 | 1000 | 1.000 | NONE | 穗穗念 |
 | 对应 5 个 QAlt 版 | 30,463 | 29,636 | 1000 | 1.000 | NONE | 穗穗念 |
-| MiSans 全部 10 个字重（`Compare\MiSans\`） | 29,758 | 29,571 | 1000 | 4.009 | HNYI | Beijing Xiaomi Mobile Software & Hanyi Fonts |
+| MiSans 全部 10 个字重 | 29,758 | 29,571 | 1000 | 4.009 | HNYI | Beijing Xiaomi Mobile Software & Hanyi Fonts |
 | FavoritVariable.ttf | 700 | 504 | 1000 | 2.100 | ABCD | Johannes Breyer, Fabian Harb, Erkin Karamemet（Dinamo） |
 
 MiSans 十个字重的字形总数、cmap 码位数、UPM、版本号（4.009）、厂商 ID 完全一致，仅轮廓与 OS/2 字重值不同：
@@ -76,9 +76,9 @@ Favorit 为可变字体，轴范围 `wght 200–700`（默认 400）、`ital 0�
 
 ---
 
-## 三、MoSans-Regular vs MiSans-Regular：逐字形一致性
+### 三、MoSans 与 MiSans 逐字形一致性检验
 
-### 3.1 总体
+#### 3.1 总体
 
 | 指标 | 数值 |
 |---|---|
@@ -90,7 +90,7 @@ Favorit 为可变字体，轴范围 `wght 200–700`（默认 400）、`ital 0�
 
 上述数值在本轮全字重比对中经复核，且**五个字重对各自同名 MiSans 字重的结果完全一致**（详见第五节）。上一版报告此处记为 29,059，系早期脚本口径差异，现以全量重算的 29,091 为准。
 
-### 3.2 按 Unicode 区块分解（差异集中区）
+#### 3.2 按 Unicode 区块分解（差异集中区）
 
 | 区块 | 完全相同 | 不同 | 合计 |
 |---|---|---|---|
@@ -116,7 +116,7 @@ Favorit 为可变字体，轴范围 `wght 200–700`（默认 400）、`ital 0�
 
 **汉字（表意文字）合计 27,781 个，完全相同 27,781 个，一致率 100.00%。**
 
-### 3.3 像素级验证
+#### 3.3 像素级验证
 
 在 1254 个分层抽样码位（504 拉丁 + 600 汉字 + 150 其他）上，**固定以 MiSans-Regular 为对照**：
 
@@ -130,9 +130,10 @@ Favorit 为可变字体，轴范围 `wght 200–700`（默认 400）、`ital 0�
 
 MoSans-Regular 的汉字区 IoU 恰为 **1.0000**，即抽样汉字渲染后像素完全重合；中位数为 1.0 说明超过半数抽样字形像素全等。
 
-**注意本表的读法**：其余四个字重的汉字 IoU 低于 1.0，是因为对照固定为 MiSans-**Regular**（跨字重比较），而非它们各自对应的 MiSans 字重。改用同名字重对照后，五个字重的汉字 IoU **全部为 1.0000**——见第五节。上一版报告曾据本表误判其余字重为"加粗派生"，该推断已被推翻。
+> [!NOTE]
+> 注：其余四个字重的汉字 IoU 低于 1.0，是因为对照固定为 MiSans-**Regular**（跨字重比较），而非其各自对应的 MiSans 字重。改用同名字重对照后，五个字重的汉字 IoU **全部为 1.0000**.
 
-### 3.4 那 475 个差异字形与 MiSans 的关系
+#### 3.4 差异字形与 MiSans 的关系
 
 | 指标 | 数值 |
 |---|---|
@@ -145,10 +146,8 @@ MoSans-Regular 的汉字区 IoU 恰为 **1.0000**，即抽样汉字渲染后像�
 
 ---
 
-## 四、差异字形的来源：Favorit
-
-### 4.1 字重配对扫描
-
+### 四、差异字形与 Favorit 比对
+#### 4.1 字重配对扫描
 对 475 个差异码位，将每个 MoSans 字重与 Favorit 的 6 个字重实例（200/300/400/500/600/700）逐一比对，取最佳匹配：
 
 | MoSans 字重 | 最佳匹配 Favorit wght | 原始平均 IoU | 形状归一化 IoU | 原始 IoU≥0.95 | 归一化 IoU≥0.95 |
@@ -159,9 +158,9 @@ MoSans-Regular 的汉字区 IoU 恰为 **1.0000**，即抽样汉字渲染后像�
 | Semibold | **600** | 0.9062 | 0.9353 | 184 | 116 / 252 |
 | Bold | **700** | **0.9223** | **0.9476** | **217** | **152 / 252** |
 
-最佳匹配字重呈**严格单调对应**（Light→200、Regular→300、Medium→400、Semibold→600、Bold→700），与 Favorit 的可变字重轴一一对齐。这种规律性不可能由巧合产生。
+最佳匹配字重呈**严格单调对应**，与 Favorit 的可变字重轴逐一对齐。这种规律性不可能由巧合产生。
 
-### 4.2 对照组
+#### 4.2 对照组
 
 | 比对 | 原始平均 IoU | 形状归一化 IoU | 归一化 IoU≥0.95 |
 |---|---|---|---|
@@ -173,7 +172,7 @@ MoSans-Regular 的汉字区 IoU 恰为 **1.0000**，即抽样汉字渲染后像�
 
 同一批字形，对 Favorit 的相似度是对 MiSans 的 **1.8 倍**，且高相似字形数量相差 **20–40 倍**。基线 0.50 代表两款无关黑体在同码位上的天然重合水平，MoSans 差异字形对 Favorit 的 0.87–0.92 远超该基线。
 
-### 4.3 全 504 码位比对（Favorit wght=400）
+#### 4.3 全 504 码位比对（Favorit wght=400）
 
 | MoSans 字重 | 平均 IoU | 中位 IoU | P90 |
 |---|---|---|---|
@@ -185,7 +184,7 @@ MoSans-Regular 的汉字区 IoU 恰为 **1.0000**，即抽样汉字渲染后像�
 
 MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**，即粗细几乎完全一致——这解释了为何 Medium 而非 Regular 是最佳匹配：MoSans 的拉丁字重标定整体比 Favorit 偏移了一档。
 
-### 4.4 逐字明细（MoSans-Medium vs Favorit wght400，325 个拉丁差异字形）
+#### 4.4 逐字明细（MoSans Medium 对比 Favorit wght=400，325 个拉丁差异字形）
 
 | 相似度区间 | 归一化 IoU 计数 | 原始 IoU 计数 |
 |---|---|---|
@@ -195,19 +194,16 @@ MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**�
 
 **归一化后完全一致（IoU = 1.0000）的字形**：`E H I L T [ ] l t ı ŧ ȷ`
 
-**紧随其后（IoU ≥ 0.996）**：`U Ţ Ŭ Ú Þ D Ł P` 等
+**不完全一致但相似度极高（IoU ≥ 0.996）的字形**：`U Ţ Ŭ Ú Þ D Ł P` 等
 
 相似度最低的是 `½ ¾ ĥ & ǽ` 等分数连字与特殊组合字形（0.28–0.42），这类字形结构复杂、可能经过重绘或组件重组。
 
-明细见 `D:\字之证\SP1 汀鹭文楷盗作事件\Compare\_work\latin_detail.csv`
+<!-- 明细见 `D:\字之证\SP1 汀鹭文楷盗作事件\Compare\_work\latin_detail.csv` -->
 
 ---
 
-## 五、全字重比对：MiSans 同名字重与 MoSans 的逐一对应
-
-> **本节为本轮新增，并整体替换上一版第五节。** 上一版仅有 MiSans-Regular 一个对照文件，据"advance 恒定、厚度比集中、包围盒对称外扩"推断 MoSans 其余字重系机械加粗派生。补齐 MiSans 全部 10 个字重后，该推断被证伪：那些特征来自 **MiSans 家族本身的设计一致性**（各字重共用字宽、粗细匀速递进），不是 MoSans 做了描边操作。
-
-### 5.1 50 组全量交叉比对矩阵
+### 五、全字重对比
+#### 5.1 50 组全量交叉比对矩阵
 
 将 MoSans 5 个字重与 MiSans 10 个字重两两配对，共 50 组，每组对全部 29,571 个共同码位做逐控制点哈希比对。下表为**轮廓完全相同的码位数**：
 
@@ -221,13 +217,13 @@ MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**�
 
 矩阵呈**极其锐利的对角线**：每个 MoSans 字重只与**同名**的 MiSans 字重大规模匹配（29,096），与其余九个字重的匹配数一律只有 183–185。
 
-**匹配区分度**：最佳 29,096 vs 次佳 184–185，相差约 **158 倍**。更关键的是——**所有 45 组非同名配对的汉字全等数均为 0**（27,781 个汉字无一相同）。这排除了"同源母版派生"的可能：若 MoSans 是在某一 MiSans 字重上加粗得到，其汉字骨架的控制点结构会与母版保持大量一致；实测为零，说明每个字重的汉字都是**从对应的 MiSans 字重整体取用**。
+**匹配区分度**：最佳 29,096 与次佳 184–185，相差约 **158 倍**。**所有 45 组非同名配对的汉字全等数均为 0**（27,781 个汉字无一相同），排除了「同源母版派生」的可能：若 MoSans 是在某一 MiSans 字重上加粗得到，其汉字骨架的控制点结构会与母版保持大量一致；实测为零，说明每个字重的汉字都是**从对应的 MiSans 字重整体取用**。
 
 那 183–185 个跨字重仍相同的码位，是与字重无关的字形（空格类、部分制表符与方块元素、几何符号等），在所有字重中本就一致。
 
-### 5.2 五对同名字重的比对结果
+#### 5.2 五对同名字重的比对结果
 
-| MoSans（usWeight） | 对应 MiSans（usWeight） | 共同码位 | 轮廓全等 | 占比 | 汉字全等 | 轮廓+字宽全等 | 差异码位 | 差异分布 |
+| MoSans（Weight） | 对应 MiSans（Weight） | 共同码位 | 轮廓全等 | 占比 | 汉字全等 | 轮廓+字宽全等 | 差异码位 | 差异分布 |
 |---|---|---|---|---|---|---|---|---|
 | Light（300） | MiSans-Light（**250**） | 29,571 | **29,096** | 98.394% | **27,781 / 27,781** | 29,091 | 475 | 拉丁 325 + 其他 150 |
 | Regular（400） | MiSans-Regular（**330**） | 29,571 | **29,096** | 98.394% | **27,781 / 27,781** | 29,091 | 475 | 拉丁 325 + 其他 150 |
@@ -235,36 +231,36 @@ MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**�
 | Semibold（600） | MiSans-Semibold（**520**） | 29,571 | **29,096** | 98.394% | **27,781 / 27,781** | 29,091 | 475 | 拉丁 325 + 其他 150 |
 | Bold（700） | MiSans-Bold（**630**） | 29,571 | **29,096** | 98.394% | **27,781 / 27,781** | 29,091 | 475 | 拉丁 325 + 其他 150 |
 
-五对的各项数值**完全相同**，连差异码位的分布都一字不差。这种整齐程度只有一种解释：同一套操作流程被施加在 MiSans 的五个字重上——保留全部汉字与非拉丁字形，替换同一批 475 个拉丁/符号码位。
+五对的各项数值**完全相同**，包括差异码位的分布。这表明，同一套操作流程被施加在 MiSans 的五个字重上——保留全部汉字与非拉丁字形，替换同一批 475 个拉丁/符号码位。
 
 **合计：138,905 个汉字字形（27,781 × 5）逐控制点完全一致，零差异。**
 
-### 5.3 像素级独立复核
+#### 5.3 像素级独立复核
 
 哈希比对之外，另用栅格化渲染做独立验证。对每对同名字重取 1,254 个分层抽样码位（600 汉字 + 504 拉丁 + 150 其他）：
 
-| 配对 | 总体平均 IoU | **汉字区 IoU** | 汉字像素全等 | 总像素全等 | 平均笔画厚度比 |
+| 字重 | 总体平均 IoU | **汉字区 IoU** | 汉字像素全等 | 总像素全等 | 平均笔画厚度比 |
 |---|---|---|---|---|---|
-| MoSans-Light ↔ MiSans-Light | 0.7841 | **1.0000** | **600 / 600** | 755 | 1.0736 |
-| MoSans-Regular ↔ MiSans-Regular | 0.8203 | **1.0000** | **600 / 600** | 755 | 1.0160 |
-| MoSans-Medium ↔ MiSans-Medium | 0.8235 | **1.0000** | **600 / 600** | 755 | 1.0050 |
-| MoSans-Semibold ↔ MiSans-Semibold | 0.8163 | **1.0000** | **600 / 600** | 755 | 0.9686 |
-| MoSans-Bold ↔ MiSans-Bold | 0.8089 | **1.0000** | **600 / 600** | 755 | 0.9504 |
+| Light | 0.7841 | **1.0000** | **600 / 600** | 755 | 1.0736 |
+| Regular | 0.8203 | **1.0000** | **600 / 600** | 755 | 1.0160 |
+| Medium | 0.8235 | **1.0000** | **600 / 600** | 755 | 1.0050 |
+| Semibold | 0.8163 | **1.0000** | **600 / 600** | 755 | 0.9686 |
+| Bold | 0.8089 | **1.0000** | **600 / 600** | 755 | 0.9504 |
 
-五对的汉字区 IoU 全部恰为 **1.0000**，且最小值也是 1.0（即无一例外），600 个抽样汉字全部像素级完全重合。厚度比全部落在 **0.95–1.08** 的窄区间内——若 MoSans 做过加粗，该比值会显著偏离 1。
+五对的汉字区 IoU 全部恰为 **1.0000**，且最小值也是 1.0（即无一例外），600 个抽样汉字全部像素级完全重合。厚度比全部落在 **0.95–1.08** 的窄区间内——若 MoSans 做过加粗，该比值会显著偏离 1.
 
-**跨字重对照（同样 600 汉字样本，用于证伪"加粗派生"）：**
+**跨字重对照（同样 600 汉字样本）：**
 
 | 对照组 | 平均 IoU | 像素全等数 |
 |---|---|---|
-| MoSans-Bold ↔ MiSans-**Regular** | 0.6222 | **0 / 600** |
-| MoSans-Light ↔ MiSans-**Regular** | 0.6858 | **0 / 600** |
-| MoSans-Bold ↔ MiSans-**Heavy**（相邻更粗字重） | 0.9226 | **0 / 600** |
-| MoSans-Light ↔ MiSans-**Thin**（相邻更细字重） | 0.4090 | **0 / 600** |
+| MoSans-Bold, MiSans-**Regular** | 0.6222 | **0 / 600** |
+| MoSans-Light, MiSans-**Regular** | 0.6858 | **0 / 600** |
+| MoSans-Bold, MiSans-**Heavy**（相邻更粗字重） | 0.9226 | **0 / 600** |
+| MoSans-Light, MiSans-**Thin**（相邻更细字重） | 0.4090 | **0 / 600** |
 
 跨字重对照全部为 0 个像素全等，与同名字重的 600/600 形成决定性反差。即便取最接近的相邻字重（MoSans-Bold vs MiSans-Heavy，IoU 0.9226），也没有一个字形完全相同。
 
-### 5.4 每个字重的拉丁部分同样按字重配对
+#### 5.4 每个字重的拉丁部分同样按字重配对
 
 对每对中的 475 个差异码位，扫描 Favorit 的 6 个字重实例：
 
@@ -278,20 +274,20 @@ MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**�
 
 拉丁侧与汉字侧的字重配对**同步递进**：MoSans 每个字重的汉字取自 MiSans 同名字重，拉丁取自 Favorit 对应字重实例。这是一次**按字重成套的组装**，不是单字重拼接后再加粗。
 
-### 5.5 结论与对 README 的重新评估
+#### 5.5 结论与对 README 的重新评估
 
 **技术结论**：MoSans 的五个字重，是把 MiSans 五个同名字重的汉字与非拉丁字形**原样搬入**，再各自换上 Favorit 对应字重的拉丁字形，最后改写元数据、重做 hinting 后重新封装。全过程**未见任何独立的字形绘制**。
 
 **对 README 表述的重新评估**：README 称"五个离散、分别绘制的轮廓。没有伪粗、没有插值、没有字重轴"。
 
-- 「没有伪粗、没有插值、没有字重轴」——**属实**。本轮证实 MoSans 确实未做描边加粗或插值，五个字重是五套独立的轮廓数据。上一版报告的"机械加粗"指控**予以撤回**。
-- 「分别绘制」——**仍不属实**。五套轮廓并非绘制所得，而是分别复制自 MiSans 的五个现成字重。
+- 「没有伪粗、没有插值、没有字重轴」**属实**。该对比报告证实 MoSans 确实未做描边加粗或插值，五个字重是五套独立的轮廓数据。
+- 但「分别绘制」**不属实**。五套轮廓并非绘制所得，而是分别复制自 MiSans 的五个现成字重。
 
-换言之，问题的性质从"复制一个字重再机械加粗"更正为"**成套复制五个字重**"。对权利人而言，涉及的被复制字形数量从 27,781 个扩大到 **138,905 个**，覆盖 MiSans 商用字体家族中的五个字重，侵权范围**显著扩大**而非减轻。
+换言之，问题的性质上升到＂**成套复制五个字重**」。对权利人而言，涉及的被复制字形数量从 27,781 个扩大到 **138,905 个**，覆盖 MiSans 商用字体家族中的五个字重，侵权范围**显著扩大**。
 
 ---
 
-## 六、QAlt 版本的实质
+### 六、QAlt 版本的实质
 
 | 检查项 | 结果 |
 |---|---|
@@ -304,7 +300,7 @@ MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**�
 
 ---
 
-## 七、元数据层面的观察
+### 七、元数据
 
 | 项目 | MoSans | MiSans | Favorit |
 |---|---|---|---|
@@ -317,7 +313,7 @@ MoSans-Medium 与 Favorit Regular（wght 400）的笔画厚度比为 **1.0093**�
 | DSIG 数字签名 | 无 | **有** | **有** |
 | vhea / vmtx 竖排表 | 无 | **有** | 无 |
 
-MoSans 抹去了 MiSans 原有的 DSIG 签名与竖排度量表，重新做了 TrueType hinting（fpgm/prep/cvt），并改写了全部署名信息。**表级哈希无一相同**——文件层面做了重新封装，但字形轮廓数据被原样保留。
+MoSans 抹去了 MiSans 原有的 DSIG 签名与竖排度量表，重新做了 TrueType hinting（fpgm/prep/cvt），并改写了全部署名信息。**表级哈希无一相同**，因为文件已被重新封装，但字形轮廓数据被原样保留。
 
 **字重标定的系统性上调**：MiSans 使用非标准字重刻度，MoSans 在复制其轮廓后统一改标为常规刻度：
 
@@ -329,17 +325,14 @@ MoSans 抹去了 MiSans 原有的 DSIG 签名与竖排度量表，重新做了 T
 | Semibold = 600 | MiSans-Semibold | 520 | +80 |
 | Bold = 700 | MiSans-Bold | 630 | +70 |
 
-五个字重一律上调，最大增幅达 120（Medium）。这与拉丁部分"MoSans-Medium 才对应 Favorit-400"的偏移现象方向一致，说明整个字重体系被系统性地重新标注，使同一套轮廓在排版软件中显示为更粗的档位。
+五个字重一律上调，最大增幅达 120（Medium）。这与拉丁部分「MoSans-Medium」才对应「Favorit-400」的偏移现象方向一致，说明整个字重体系被系统性地重新标注，使同一套轮廓在排版软件中显示为更粗的档位。
 
-此外，MiSans-Bold 的 nameID 2 为 "Bold" 且 `head.macStyle` 置位、`OS/2.fsSelection` 为 288（含 BOLD 位），而 MiSans 其余九个字重的 nameID 2 一律为 "Regular"、靠 nameID 16/17 区分排版字重——MoSans 沿用了这一族名/子族结构，但抹去了 MiSans 字样。
+此外，MiSans-Bold 的 nameID 2 为「Bold」且 `head.macStyle` 置位、`OS/2.fsSelection` 为 288（含 BOLD 位），而 MiSans 其余九个字重的 nameID 2 一律为「Regular」、靠 nameID 16/17 区分排版字重。MoSans 沿用了这一族名/子族结构，但抹去了 MiSans 字样。
 
 ---
 
-## 八、许可核对
-
-本节依据用户指定的两个来源页面及其指向的官方条款原文，核对 MoSans 的许可声明是否成立。
-
-### 8.1 三方许可性质对照
+### 八、许可核对
+#### 8.1 三方许可性质对照
 
 | 项目 | 权利人 | 许可类型 | 是否允许修改字形 | 是否允许再分发字体文件 |
 |---|---|---|---|---|
@@ -347,9 +340,9 @@ MoSans 抹去了 MiSans 原有的 DSIG 签名与竖排度量表，重新做了 T
 | **Favorit / OpenAI Sans** | Dinamo Typefaces GmbH（瑞士/德国） | 商业 EULA v2.57；OpenAI Sans 为其定制版，Availability 标注 **Custom** | **明确禁止** | **明确禁止** |
 | **MoSans（自称）** | 署名"穗穗念" / GitHub Euphrosina | SIL Open Font License 1.1，保留字体名 "MoSans" | 声称允许 | 声称允许 |
 
-**关键事实：MoSans 的两个字形来源，都不允许它做它已经做的事。**
+**关键事实：** MoSans 的两个字形来源，都不允许它做它已经做的事。
 
-### 8.2 MiSans 官方协议原文（来源：hyperos.mi.com/font/download）
+#### 8.2 MiSans 官方协议原文（来源：hyperos.mi.com/font/download）
 
 > 根据本协议的条款和条件，许可方在此授予您一份不可转让的、非独占的、免版税的、**可撤销的**、全球性的版权许可，使您依照本协议约定使用 MiSans 字体，前提是符合下列条件：
 >
@@ -370,25 +363,25 @@ MoSans 抹去了 MiSans 原有的 DSIG 签名与竖排度量表，重新做了 T
 | 第 2 条：不得改编或二次开发 | **五个字重各取用 MiSans 同名字重的 27,781 个汉字轮廓，合计 138,905 个汉字字形原样复制**；替换 475 个拉丁/符号码位为 Favorit 字形；重做 hinting（fpgm/prep/cvt）；删除 DSIG 与 vhea/vmtx；改写全部元数据与字重标定 | **违反** |
 | 第 3 条：不得再分发字体软件或副本 | 以 GitHub 公开仓库 + Release ZIP 形式分发 10 个 TTF，每个含 30,463 字形，其中 **29,096 个码位轮廓与 MiSans 同名字重逐点相同**；五个字重合计 145,480 个码位轮廓直接来自 MiSans | **违反** |
 
-注意第 2 条与 FAQ 的边界：官方允许"调节粗细、间距"指的是**在排版软件中调用时的参数调整**，禁止的是"单独将字体或其组件进行外观上的更改"——即修改字体文件本身的轮廓并另存为新字体。MoSans 把 MiSans 五个字重的轮廓搬入自制字体、替换部分字形、改写元数据后重新打包发布，属于典型的"改编与二次开发"，而非被允许的排版调节。
+注意第 2 条与 FAQ 的边界：官方允许「调节粗细、间距」指的是**在排版软件中调用时的参数调整**，禁止的是「单独将字体或其组件进行外观上的更改」，即修改字体文件本身的轮廓并另存为新字体。MoSans 把 MiSans 五个字重的轮廓搬入自制字体、替换部分字形、改写元数据后重新打包发布，属于「改编与二次开发」，而非被允许的排版调节。
 
-需要强调：本轮全字重比对**扩大而非缩小**了涉案范围。上一版报告认为只有 Regular 一个字重的汉字被复制、其余为派生；现已证实**五个字重的汉字全部是原样复制**，涉及 MiSans 家族中五个独立字重的完整汉字集。
+需要强调：该报告比对**扩大**了涉案范围。现已证实**五个字重的汉字全部是原样复制**，涉及 MiSans 家族中五个独立字重的完整汉字集。
 
-第 3 条的例外条款（"使用 MiSans 创作的作品可分发"）也不适用：MoSans 分发的不是"用字体做出的海报/logo/App"，而是**字体软件本身**。
+第 3 条的例外条款（使用 MiSans 创作的作品可分发）也不适用：MoSans 分发的不是「用字体做出的海报/logo/App」，而是**字体软件本身**。
 
-### 8.3 Dinamo EULA 原文（来源：abcdinamo.com/licenses，v2.57）
+#### 8.3 Dinamo EULA 原文（来源：abcdinamo.com/licenses，v2.57）
 
-§9 Restrictions 明确列出禁止事项，其中与本案直接相关的有：
+**§9 Restrictions** 明确列出禁止事项，其中与本案直接相关的有：
 
-> • Convert the fonts to different formats
-> • **Modify, reverse engineer, decompile or disassemble the fonts**
-> • **Make new fonts based on the design that's in the fonts**
-> • Embed the fonts in a way that end users can access them
-> • Share the fonts with third parties (unless you buy a Subcontractor license)
-> • **Put the fonts on public servers**
-> • **Put the fonts in public repositories**
+> - Convert the fonts to different formats
+> - **Modify, reverse engineer, decompile or disassemble the fonts**
+> - **Make new fonts based on the design that's in the fonts**
+> - Embed the fonts in a way that end users can access them
+> - Share the fonts with third parties (unless you buy a Subcontractor license)
+> - **Put the fonts on public servers**
+> - **Put the fonts in public repositories**
 
-§4 并声明："We retain ownership of the fonts and everything that's in them. Any rights that are not specifically given by us in this contract are reserved."
+§4 声明："We retain ownership of the fonts and everything that's in them. Any rights that are not specifically given by us in this contract are reserved."
 
 Favorit 字体文件内嵌的 nameID 13 许可声明同样写明：
 
@@ -404,9 +397,9 @@ Favorit 字体文件内嵌的 nameID 13 许可声明同样写明：
 | Put the fonts on public servers | Release ZIP 公开下载 | **违反** |
 | Renaming（nameID 13） | 改名为 MoSans，抹去 Dinamo 署名与商标声明 | **违反** |
 
-关于用户提供的 fontson.com 页面：该页说明 **OpenAI Sans 是 Dinamo 为 OpenAI 定制的 Favorit 版本**（"Custom version of Favorit from Dinamo"，2024 年，设计师 Veit Moeller、Shannon Jager），Availability 标为 **Custom**，即非零售、不对外授权。OpenAI 官方品牌页亦声明"所有 OpenAI 商标及受版权保护的作品均归 OpenAI 所有"，且禁止未经授权的修改与衍生。
+关于用户提供的 fontson.com 页面：该页说明 **OpenAI Sans 是 Dinamo 为 OpenAI 定制的 Favorit 版本**（"Custom version of Favorit from Dinamo"，2024 年，设计师 Veit Moeller、Shannon Jager），Availability 标为 **Custom**，即非零售、不对外授权。OpenAI 官方品牌页亦声明「所有 OpenAI 商标及受版权保护的作品均归 OpenAI 所有」，且禁止未经授权的修改与衍生。
 
-因此无论 MoSans 的拉丁字形取自零售版 Favorit 还是 OpenAI Sans 定制版，**两条路径都不存在允许其修改并再分发的授权基础**。本报告的比对基准是本地 `FavoritVariable.ttf`（Dinamo 零售可变版，nameID 0 载明 "Copyright 2020 Dinamo"），比对结论指向 Favorit 设计本身。
+因此无论 MoSans 的拉丁字形取自零售版 Favorit 还是 OpenAI Sans 定制版，**两条路径都不存在允许其修改并再分发的授权基础**。本报告的比对基准是本地 `FavoritVariable.ttf`（Dinamo 零售可变版，nameID 0 载明 ｀Copyright 2020 Dinamo｀），比对结论指向 Favorit 设计本身。
 
 ### 8.4 MoSans 自身 OFL 声明的效力问题
 
@@ -420,23 +413,23 @@ OFL 1.1 的授权主体是 **Copyright Holder**——只有真正的版权持有
 - 汉字部分（每个字重 27,781 个，占字符集 93.7%；**五个字重合计 138,905 个字形**）版权属小米科技，其协议明确禁止改编与再分发；
 - 拉丁部分（每个字重 475 个差异码位）设计版权归 Dinamo，其 EULA 明确禁止基于该设计制作新字体。
 
-**无人能对自己不拥有的权利作出授权。** MoSans 单方面声明 OFL，不能使前述禁止条款失效，也不能为下游使用者提供有效的权利担保。OFL 第 5 条要求"字体软件必须完全在本许可下分发"，但这一要求的前提是分发者本就有权如此分发——本案不具备该前提。
+**无人能对自己不拥有的权利作出授权。** MoSans 单方面声明 OFL，不能使前述禁止条款失效，也不能为下游使用者提供有效的权利担保。OFL 第 5 条要求「字体软件必须完全在本许可下分发」，但这一要求的前提是分发者本就有权如此分发——本案不具备该前提。
 
 此外，OFL 的 DISCLAIMER 明确不提供 NONINFRINGEMENT（不侵权）担保。这意味着即便下游使用者善意相信 OFL 声明，一旦小米或 Dinamo 主张权利，**使用者自身仍可能承担侵权责任，且无法向 MoSans 作者追偿**。
 
-### 8.5 文档陈述与事实不符
+#### 8.5 文档陈述与事实不符
 
 | MoSans 文档原文 | 本报告实测 |
 |---|---|
-| README：「没有伪粗、没有插值、没有字重轴」 | **属实**。50 组交叉比对证实五个字重是五套独立轮廓，未做描边加粗或插值。上一版报告的相反指控予以撤回 |
+| README：「没有伪粗、没有插值、没有字重轴」 | **属实**。50 组交叉比对证实五个字重是五套独立轮廓，未做描边加粗或插值。|
 | README：「五个离散、**分别绘制**的轮廓」 | **不属实**。五套轮廓分别原样复制自 MiSans 的五个同名字重（每对 27,781 个汉字逐点全等），并非绘制所得 |
 | README：「这套字体为多文种混排而设计」 | 汉字 100% 取自 MiSans 同名字重，拉丁取自 Favorit 对应字重，未见独立设计痕迹 |
 | CHANGELOG：「首次开源发布」（2026-12-25） | 未披露任何上游来源 |
 | LICENSE：署名 Euphrosina 为版权人 | 93.7% 字符的轮廓数据版权属于小米，涉及五个字重共 138,905 个汉字字形 |
 
-README 与 CHANGELOG 中**完全没有出现 MiSans、小米、Favorit、Dinamo 中的任何一个词**。这不只是遗漏致谢，而是使下游使用者无从知晓真实权利状态。
+README 与 CHANGELOG 中**完全没有出现 MiSans、小米、Favorit、Dinamo 等原型字体及其版权方**。这不只是遗漏致谢，而是使下游使用者无从知晓真实权利状态。
 
-### 8.6 许可风险结论
+#### 8.6 许可风险结论
 
 | 风险项 | 等级 | 说明 |
 |---|---|---|
@@ -446,11 +439,12 @@ README 与 CHANGELOG 中**完全没有出现 MiSans、小米、Favorit、Dinamo 
 | 违反 Dinamo EULA §9（禁止修改、基于其设计制作新字体、公开仓库分发） | **高** | 拉丁部分 250/325 字形相似度 ≥0.90 |
 | OFL 声明缺乏权利基础 | **高** | 无权对他人版权作品作出开源授权 |
 | 下游使用者连带风险 | **高** | OFL 不担保不侵权；商业项目使用 MoSans 可能同时面对小米与 Dinamo 两方主张 |
-| 文档虚假陈述（"分别绘制"） | 中 | 轮廓实为复制自 MiSans 五个字重，与"绘制"表述矛盾，可能构成对使用者的误导 |
+| 文档虚假陈述（「分别绘制」） | 中 | 轮廓实为复制自 MiSans 五个字重，与「绘制」表述矛盾，可能构成对使用者的误导 |
 
-**综合判定：MoSans 的许可存在实质性问题，其 OFL 1.1 声明不能成立。** 该字体不是可安全用于商业项目的开源字体。已在使用 MoSans 的项目，建议改用来源清晰、授权明确的替代方案——需要 MiSans 汉字观感可直接使用 MiSans 本体（免费商用，但须遵守其三条协议、注明出处且不得修改字体文件）；需要开源可修改的中文字体，可选择思源黑体等真正采用 OFL 且权利人自行授权的字体。
+**综合判定：** MoSans 的许可存在实质性问题，其 OFL 1.1 声明不能成立。   
+该字体不是可安全用于商业项目的开源字体。已在使用 MoSans 的项目，建议改用来源清晰、授权明确的替代方案——需要 MiSans 汉字观感可直接使用 MiSans 本体（免费商用，但须遵守其三条协议、注明出处且不得修改字体文件）；需要开源可修改的中文字体，可选择思源黑体等真正采用 OFL 且权利人自行授权的字体。
 
-### 8.7 本节局限
+#### 8.7 本节局限
 
 - 小米协议原文取自官方下载页 hyperos.mi.com/font/download 与 100font 转载全文，两处表述一致；用户指定的 hyperos.mi.com/font/details/sc 为字体展示页，本身不含协议正文，故以同站下载页为准。
 - Dinamo EULA 为访问时的 v2.57 版，商业条款可能随时间更新；实际维权应以侵权发生时有效的版本为准。
@@ -459,7 +453,7 @@ README 与 CHANGELOG 中**完全没有出现 MiSans、小米、Favorit、Dinamo 
 
 ---
 
-## 九、方法学说明与局限
+### 九、方法学说明与局限
 
 **已做的严谨性控制**：
 - 复合字形（MoSans 262 个、Favorit 64 个、MiSans 33 个）全部展开为真实轮廓后比对，避免组件引用造成的假性差异
@@ -474,7 +468,7 @@ README 与 CHANGELOG 中**完全没有出现 MiSans、小米、Favorit、Dinamo 
 **局限**：
 - 栅格化 IoU 受 128 ppem 分辨率限制，细微差异可能被平滑；但逐点哈希比对不受此影响，汉字结论以哈希为准
 - Favorit 仅提供了可变字体版本，未获得其静态实例原始文件；字重扫描通过 fontTools instancer 生成，与官方静态版可能存在极微小差别
-- 未比对 GPOS/GSUB 排版特性与 kerning 数据的来源
+- 未比对 GPOS/GSUB 排版特性与 kerning 数据的来源，推测是使用西文字体 Favorit 后直接使用其数据
 - 475 个差异字形中约 23% 归一化 IoU 低于 0.90，这部分可能经过二次修改或来自第三来源，本报告未进一步溯源
 - MiSans 的 Thin / ExtraLight / Normal / Demibold / Heavy 五个字重在 MoSans 中无对应产品，仅作为交叉对照使用；无法据此判断 MoSans 是否曾取用这些字重
 
@@ -483,15 +477,15 @@ README 与 CHANGELOG 中**完全没有出现 MiSans、小米、Favorit、Dinamo 
 - 链接：https://www.bilibili.com/video/BV18pSTz5Euh/
 - UP 主：与我短暂相爱；发布时间：2026-12-25 17:57（UTC+8）；时长约 42 秒
 - 视频简介提及：
-  > 这是我做的一款开源中文字体：MoSans。
-  > 第一版 v1.000 正式开源。
-  ……
-  > GitHub 仓库（觉得好用的话，欢迎点亮 Star）：https://github.com/Euphrosina/MoSans
+  > 这是我做的一款开源中文字体：MoSans。  
+  > 第一版 v1.000 正式开源。  
+  ……  
+  > GitHub 仓库（觉得好用的话，欢迎点亮 Star）：https://github.com/Euphrosina/MoSans  
   > 【考据注记】授权：SIL Open Font License 1.1，免费开源、允许商用。保留字体名称（Reserved Font Name）为 MoSans。Copyright 2026 Euphrosina
 
 - UP 主置顶评论：
-  > 仓库地址：https://github.com/Euphrosina/MoSans
-  ……
+  > 仓库地址：https://github.com/Euphrosina/MoSans  
+  ……  
   > 下一版想要什么特性或字重，也欢迎在这条下面留言。
 
 该视频不直接托管字体文件，但在公开宣传这一未经 ABC Dinamo、汉仪字库核实的 OFL 授权，并通过置顶评论和简介把观众引向上述 GitHub 仓库，是典型的侵权行为。
