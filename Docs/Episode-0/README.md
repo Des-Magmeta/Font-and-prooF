@@ -114,4 +114,4 @@ SIL OFL 1.1 许可协议中文译文
 16. [云岫小窝《iOS 27 Beta 2 苹方 VF，附技术分析》](https://mp.weixin.qq.com/s/odh0sFhKd5kp5mkE9c9P4w)
 
 > [!NOTE] 
-> 注：第 [9] 条原文链接已于 2026 年 9 月 14 日失效，经确认作者已删除，相关原文见本仓库备份<sub>[↗](https://github.com/Des-Magmeta/Font-and-prooF/Images/Quan-Shen-Zhi/Original_P1_Full.png)</sub>。
+> 注：第 [9] 条原文链接已于 2026 年 9 月 14 日失效，经确认作者已删除，相关原文见本仓库备份<sub>[↗](https://github.com/Des-Magmeta/Font-and-prooF/tree/main/Images/Quan-Shen-Zhi/Original_P1_Full.png)</sub>。
