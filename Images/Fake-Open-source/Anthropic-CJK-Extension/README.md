@@ -1,8 +1,8 @@
 > [!CAUTION]
 > **BAD NEWS 悲报：**  
-> It's found that the original repository was deleted or hidden in 29 Dec 2026, 21:36 (UTC). The backup repository is now added and redirected.  
+> It's found that the original repository was deleted or hidden in 29 Dec 2026, 21:36 (UTC). It was set to private around 29 Dec 2026, 4:00 (UTC), according to original author. The backup repository is now added and redirected.  
 >   
-> 原存储库在 2026 年 12 月 30 日 05:36 (UTC+8) 时被发现已删除或隐藏。备份版本链接已新增并重定向。
+> 原存储库在 2026 年 12 月 30 日 05:36 (UTC+8) 时被发现已删除或隐藏。根据作者自述，该仓库在 2026 年 12 月 29 日中午 (UTC+8) 被设为仅自己可见。备份版本链接已新增并重定向。
 
 # 虚假开源字体事件之「Anthropic Sans CJK Extension」
 ## 简介
