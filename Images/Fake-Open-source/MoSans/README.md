@@ -22,8 +22,8 @@ GitHub 项目 `Euphrosina/MoSans` 疑似未经授权使用非开源字体「Favo
 该仓库的 README、字体文件字段说明将字体作者写为「穗穗念」，以 SIL Open Font License 1.1 发布，并声明保留字体名「MoSans」。仓库的 GitHub 许可标识也被识别为 OFL-1.1。
 
 ## 技术比对
-**使用工具：** FontTools 4.40.0、Pillow 13.0.0（FreeType 2.14.3）、Python 3.13 / 3.15
-**原理概述：** 使用 FontTools 4.40.0 解析 TrueType 轮廓；轮廓坐标归一化至 1000 UPM 后做逐点哈希比对；另以纯 Python 扫描线算法在 128 ppem 下栅格化（画布 192×256，避免高音符裁切），用位掩码计算 IoU（交并比）、Dice、覆盖率与笔画厚度比。复合字形（addComponent）已展开为真实轮廓后再比对。
+**使用工具：** FontTools 4.40.0、Pillow 13.0.0（FreeType 2.14.3）、Python 3.13 / 3.15  
+**原理概述：** 使用 FontTools 4.40.0 解析 TrueType 轮廓；轮廓坐标归一化至 1000 UPM 后做逐点哈希比对；另以纯 Python 扫描线算法在 128 ppem 下栅格化（画布 192×256，避免裁切），用位掩码计算 IoU（交并比）、Dice、覆盖率与笔画厚度比。复合字形分解为真实轮廓后再比对。
 
 ### 一、核心结论
 
