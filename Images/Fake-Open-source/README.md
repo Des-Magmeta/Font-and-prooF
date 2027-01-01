@@ -7,7 +7,7 @@ GitHub 项目 `Euphrosina/TingLuWenKai`和`Euphrosina/AnthropicSans-CJK-Extentio
 ## 跳转
 - [↗ Anthropic Sans CJK Extension](./Anthropic-CJK-Extension/README.md)  
 - [↗ 汀鹭文楷](./TingLuWenKai/README.md)
-- MoSans (待补充)
+- [↗ MoSans](./MoSans/README.md)
 
 > [!CAUTION]
 > **BAD NEWS 悲报：**  
