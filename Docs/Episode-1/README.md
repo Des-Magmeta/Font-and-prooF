@@ -1,7 +1,3 @@
-> [!NOTE]
-> **测试须知：**  
-> 本篇文章计划于 2027 年 1 月 1 日发布，在此之前内容可能发生变动。
-
 # 我们为何如此痛恨字体倒卖：扪心自问，这脏钱你赚着心安吗
 <div align="center">
 
@@ -41,7 +37,7 @@
 
 <div align="center">
 
-![图示：SIL OFL 1.1 协议中文译文](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-1/license-OFL.jpg)  
+![图示：SIL OFL 1.1 协议中文译文](https://des-magmeta.github.io/_astro/license-OFL.GTrI2s62_Z2pdUTP.webp)  
 SIL OFL 1.1 协议中文译文
 
 </div>
@@ -52,13 +48,13 @@ SIL OFL 1.1 协议中文译文
 
 <div align="center">
 
-![图示：倒卖者公开的收益账单](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-1/resale_profit_list.jpg)  
+![图示：倒卖者公开的收益账单](https://des-magmeta.github.io/_astro/resale_profit_list.CjP96VaV_Z6Rn6N.webp)  
 倒卖者公开的收益账单
 
-![图示：倒卖者称倒卖所得流水 81% 归腾讯平台](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-1/response_81%25_tencent.jpg)  
+![图示：倒卖者称倒卖所得流水 81% 归腾讯平台](https://des-magmeta.github.io/_astro/response_81__tencent.DJplV7Lt_1nexiM.webp)  
 倒卖者称倒卖所得流水 81% 归腾讯平台
 
-![图示：部分平台售卖字体无免费选项](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-1/response_no_free_option.jpg)  
+![图示：部分平台售卖字体无免费选项](https://des-magmeta.github.io/_astro/response_no_free_option.DSIJSl6L_Z1qLUoD.webp)  
 部分平台售卖字体无免费选项（图源：小红书）
 
 </div>
@@ -69,7 +65,7 @@ SIL OFL 1.1 协议中文译文
 
 <div align="center">
 
-![图示：某平台将免费字体与「会员服务」捆绑出售](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-1/resale_fonts_with_VIP_service.jpg)  
+![图示：某平台将免费字体与「会员服务」捆绑出售](https://des-magmeta.github.io/_astro/resale_fonts_with_VIP_service.CxYUyq81_Z1FlLc.webp)  
 <ruby>某平台<rp>（</rp><rt>长相思</rt><rp>）</rp></ruby>将免费字体与「会员服务」捆绑出售
 
 </div>
@@ -84,7 +80,7 @@ SIL OFL 1.1 协议中文译文
 
 更糟的是，当成果被窃取时，开源字体在法律层面往往难以获得有效支持。一方面，字体作品的独创性认定在司法实践中存在争议，是视为不受保护的通用字形，还是具有独创性的美术作品，还需额外判断；另一方面，维权需要取证、公证、律师与时间，成本远高于单个倒卖链接所能带来的赔偿。企业尚有品牌、法务与渠道资源兜底，个人设计师却往往只能独自面对取证难、投诉难、维权成本高的现实。
 
-所以我们看到，在字体倒卖乱象日益猖獗的时代，某款字体被倒卖一次，未必会引发整个字体设计行业的停摆，但倒卖者每一次打包转售、收费倾销和「合集」式流通，却会实实在在地侵蚀原创设计师的心血。于是越来越多的创作者决定不再开源、不再免费发布，或者干脆放弃字体设计。[^26]最终被侵蚀的，是整个字体设计生态的创作基础。今天有人花几块钱买「字体合集」，而明天却很可能再也没有人愿意免费做一套字。
+所以我们看到，在字体倒卖乱象日益猖獗的时代，**某款字体被倒卖一次，未必会引发整个字体设计行业的停摆，但倒卖者每一次打包转售、收费倾销和「合集」式流通，却会实实在在地侵蚀原创设计师的心血**。于是越来越多的创作者决定不再开源、不再免费发布，或者干脆放弃字体设计。[^26]最终被侵蚀的，是整个字体设计生态的创作基础。今天有人花几块钱买「字体合集」，而明天却很可能再也没有人愿意免费做一套字。
 
 中文免费商用字体生态的繁荣，建立在一种脆弱的信任之上：企业相信开放字体能降低生态的摩擦成本，设计师相信自己的劳动不会反过来变成刺向自己的工具，使用者相信从正规渠道获取的字体不会在某天变成一张律师函。而倒卖行为破坏的，正是这种信任关系。它们将「善意分享」曲解成「无主资源」，把「有条件开放」偷换成「谁都可以圈地收费」，甚至将「直到开源协议变成一张废纸」这一最坏的设想提前变成现实。
 
@@ -92,7 +88,7 @@ SIL OFL 1.1 协议中文译文
 
 <div align="center">
 
-![图示：对字体版权持有双标态度的典型评论](https://raw.githubusercontent.com/Des-Magmeta/Font-and-prooF/main/Docs/Episode-1/contradiction_towards_fonts.png)  
+![图示：对字体版权持有双标态度的典型评论](https://des-magmeta.github.io/_astro/contradiction_towards_fonts.CFjfxf5X_21SRwv.webp)  
 对字体版权持有双标态度的典型评论
 
 </div>
